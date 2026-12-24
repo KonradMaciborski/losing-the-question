@@ -1,0 +1,16 @@
+Licences of the data
+
+The code is under the MIT licence (LICENSE). The files in data/ come from different sources and keep their licences:
+
+data/raw/agxqa/      AgXQA 1.1, Josue Kpodo, Parisa Kordjamshidi and A. Pouyan Nejadhashemi, MIT licence (the terms in
+                     LICENSE, with the copyright of these authors). https://doi.org/10.1016/j.compag.2024.109349
+data/raw/peqqs/      PEQQS, Maciej Rybinski, Necva Bölücü, Huichen Yang and Stephen Wan, CC BY 4.0.
+                     https://doi.org/10.5281/zenodo.15631486
+data/raw/ephy/       Open data of the E-Phy catalogue, Anses, Licence Ouverte / Open Licence. https://www.data.gouv.fr
+data/raw/misleadqa/  no data, only the description of the source and its checksum. The licence of MisleadQA was still
+                     pending in its repository on 24 December 2026.
+
+Everything else in data/, that is the items built from these sources, the replies of the models, the labels and the
+tables, is under the Creative Commons Attribution 4.0 International licence (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/legalcode. The items contain text of AgXQA and PEQQS and values of the E-Phy
+catalogue, changed as described in the headers of the scripts; please name these sources as well.

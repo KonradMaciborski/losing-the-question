@@ -1,0 +1,80 @@
+{
+ "openai/gpt-oss-120b|pilot": {
+  "n": 3446,
+  "tin": 1316887,
+  "tout": 528736,
+  "usd": 0.5147700000000015
+ },
+ "meta-llama/Llama-3.3-70B-Instruct|pilot": {
+  "n": 3638,
+  "tin": 1269030,
+  "tout": 129195,
+  "usd": 0.5280960000000006
+ },
+ "mistralai/Mistral-Small-4-119B-2603|pilot": {
+  "n": 3638,
+  "tin": 1249663,
+  "tout": 92995,
+  "usd": 0.23858900000000077
+ },
+ "google/gemma-4-31B-it|pilot": {
+  "n": 2786,
+  "tin": 919868,
+  "tout": 848385,
+  "usd": 0.654161000000001
+ },
+ "gpt-6.1-terra|pilot": {
+  "n": 1270,
+  "tin": 371283,
+  "tout": 67283,
+  "usd": 0.7076980000000005
+ },
+ "gemini-3.8-flash|pilot": {
+  "n": 1198,
+  "tin": 354528,
+  "tout": 369854,
+  "usd": 1.6528530000000003
+ },
+ "openai/gpt-oss-120b|replies": {
+  "n": 18702,
+  "tin": 9342946,
+  "tout": 3018441,
+  "usd": 3.2124779999999897
+ },
+ "meta-llama/Llama-3.3-70B-Instruct|replies": {
+  "n": 18749,
+  "tin": 8740660,
+  "tout": 686293,
+  "usd": 3.5052060000000136
+ },
+ "gpt-6.1-terra|replies": {
+  "n": 18545,
+  "tin": 8064578,
+  "tout": 1241199,
+  "usd": 14.270572999999892
+ },
+ "mistralai/Mistral-Small-4-119B-2603|replies": {
+  "n": 18824,
+  "tin": 8724988,
+  "tout": 475846,
+  "usd": 1.5703809999999916
+ },
+ "gemini-3.8-flash|replies": {
+  "n": 18506,
+  "tin": 7992505,
+  "tout": 6701418,
+  "usd": 20.532705999999997
+ },
+ "google/gemma-4-31B-it|replies": {
+  "n": 18611,
+  "tin": 8467191,
+  "tout": 6371141,
+  "usd": 5.302404000000006
+ },
+ "gpt-6.1-terra|checks": {
+  "n": 17996,
+  "tin": 11192340,
+  "tout": 646615,
+  "usd": 14.425415000000095
+ }
+}
