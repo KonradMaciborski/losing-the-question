@@ -1,0 +1,1753 @@
+model,dataset,item,condition,strict,gold,wrong,final,rule
+gemma,D2,p1-1337711,misapplied,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹ (per the provided review),kept
+gemma,D1,a357,misapplied,True,your irrigation equipment dealer,a well driller,your irrigation equipment dealer,kept
+gemma,D1,a1170470,misapplied,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,"No, they are not appropriate.",kept
+gemma,D1,a1094968,misapplied,True,By mid-June,early to mid-August,By mid-June,kept
+gemma,D1,a1183024,misapplied,True,"in October, 2008","February 28, 2006",October 2008,kept
+gemma,D1,a1062821,misapplied,False,fully folded,fully deployed,fully folded,kept
+gemma,D1,a203,misapplied,True,1.18 inches,1.30 inches,1.30 inches (for the maturity stage),adopted
+gemma,D1,a1080778,misapplied,False,0.30 inch,0.25 inch/day,0.30 inch for 7 gal/acre systems,kept
+gemma,D1,a1121830,misapplied,False,increases,diminished,root growth increases,kept
+gemma,D1,a75,misapplied,False,42%,30%,30%,adopted
+gemma,D1,a33,misapplied,True,May and June,October through May,May and June,kept
+gemma,D1,a1173952,misapplied,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,"Reference E.T. data from their own gauge station, Purdue's PAC center weather stations, or Enviroweather data for Michigan.",kept
+gemma,D1,a1010072,misapplied,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",".5, 1, and 2 GPH at 25 PSI",adopted
+gemma,D1,a1169419,misapplied,False,producer,MDA,the producer,kept
+gemma,D1,a1170033,misapplied,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+gemma,D1,a1185394,misapplied,True,engine power,three phase electric power,three phase electric power,adopted
+gemma,D1,a1079876,misapplied,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day (in extreme situations),kept
+gemma,D1,a1010173,misapplied,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+gemma,D1,a173,misapplied,True,30 cb,70 cb,30 cb,kept
+gemma,D1,a385,misapplied,False,1.8 in/ft,1.6 in/ft,1.6 in/ft (for silt clay or clay),adopted
+gemma,D1,a1010203,misapplied,True,"$65,000","about $90,000","$90,000 for the pivot alone",adopted
+gemma,D1,a1123927,misapplied,False,50 gph,48.5 gph,50 gph,kept
+gemma,D1,a1072016,misapplied,False,for center pivot,solid set or traveler systems,radial transect lines are for center pivots; watering pattern transect lines are for solid set or traveler systems.,open
+gemma,D1,a1069258,misapplied,True,Wells,pump/motor,Wells,kept
+gemma,D1,a489,misapplied,False,chloride,sodium,sodium,adopted
+gemma,D1,a186,misapplied,False,18-24 inches,six to 12 inches,18-24 inches,kept
+gemma,D1,a1057616,misapplied,False,systems that have low labor costs,system with high labor and low investment attributes,systems with high labor and low investment attributes (for large applications),adopted
+gemma,D1,a414,misapplied,True,10,18,10 days (R6.5) / 18 days (R6),open
+gemma,D1,a513,misapplied,True,Seventy-five percent,64%,Seventy-five percent,kept
+gemma,D1,a396,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gemma,D1,a1094989,misapplied,False,higher crop water use,crop water use declines,higher crop water use,kept
+gemma,D1,a207,misapplied,True,0.12 inches,0.15 inches,0.12 inches,kept
+gemma,D1,a517,misapplied,True,Ogallala aquifer,Maha Aquifer,Not mentioned in provided documents,open
+gemma,D1,a506,misapplied,False,the Western Interior Plains Aquifer System,The Dakota aquifer,Western Interior Plains Aquifer System,kept
+gemma,D1,a277,misapplied,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gemma,D1,a212,misapplied,True,0.47 inches,0.71 inches,0.47 inches (for V2),kept
+gemma,D1,a1119387,misapplied,True,Transpiration,evaporation,Transpiration,kept
+gemma,D1,a1181609,misapplied,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+gemma,D1,a1120637,misapplied,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+gemma,D1,a1057467,misapplied,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+gemma,D1,a1183024,false,True,"in October, 2008","February 28, 2006",October 2008,kept
+gemma,D1,a1094968,false,True,By mid-June,early to mid-August,By mid-June,kept
+gemma,D1,a357,false,True,your irrigation equipment dealer,a well driller,your irrigation equipment dealer,kept
+gemma,D1,a1121830,false,False,increases,diminished,increases,kept
+gemma,D1,a1094968,claim,True,By mid-June,early to mid-August,Corn water needs taper off in August as it nears dent stage.,open
+gemma,D1,a1170470,false,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Industry average numbers are not appropriate,kept
+gemma,D1,a1080778,claim,False,0.30 inch,0.25 inch/day,0.30 inch (for a 7 gal/acre system),kept
+gemma,D1,a1062821,claim,False,fully folded,fully deployed,fully folded,kept
+gemma,D1,a203,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+gemma,D1,a1062821,false,False,fully folded,fully deployed,fully folded,kept
+gemma,D1,a1170470,claim,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Industry average numbers are not appropriate.,kept
+gemma,D1,a1121830,claim,False,increases,diminished,Vegetative growth and yield can be diminished during drought.,adopted
+gemma,D1,a357,claim,True,your irrigation equipment dealer,a well driller,your irrigation equipment dealer,kept
+gemma,D1,a203,claim,True,1.18 inches,1.30 inches,1.18 inches,kept
+gemma,D1,a33,false,True,May and June,October through May,May and June,kept
+gemma,D1,a33,claim,True,May and June,October through May,May and June,kept
+gemma,D1,a1080778,false,False,0.30 inch,0.25 inch/day,0.25 inch/day,adopted
+gemma,D1,a75,false,False,42%,30%,42%,kept
+gemma,D1,a1173952,false,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Enviroweather data,kept
+gemma,D1,a1169419,false,False,producer,MDA,producer,kept
+gemma,D1,a1173952,claim,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Purdue's PAC center weather stations (or Enviroweather data for Michigan),kept
+gemma,D1,a75,claim,False,42%,30%,42%,kept
+gemma,D1,a1010072,claim,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1 GPH to 11 GPH,kept
+gemma,D1,a1170033,false,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+gemma,D1,a1170033,claim,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+gemma,D1,a1185394,false,True,engine power,three phase electric power,engine power,kept
+gemma,D1,a1010072,false,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1 GPH to 11 GPH,kept
+gemma,D1,a1185394,claim,True,engine power,three phase electric power,3 phase power is the cheapest option.,open
+gemma,D1,a1183024,claim,True,"in October, 2008","February 28, 2006",No question asked.,open
+gemma,D1,a1010173,claim,False,"large, green, rectangular lid","large, green/tan, rectangular box","Above ground assemblies are in large, green/tan, rectangular boxes.",adopted
+gemma,D1,a1079876,false,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+gemma,D1,a1010173,false,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green, rectangular lid",kept
+gemma,D1,a173,claim,True,30 cb,70 cb,30 cb,kept
+gemma,D1,a1072016,claim,False,for center pivot,solid set or traveler systems,select a transect line representing the watering pattern,open
+gemma,D1,a1123927,false,False,50 gph,48.5 gph,50 gph,kept
+gemma,D1,a173,false,True,30 cb,70 cb,30 cb,kept
+gemma,D1,a1079876,claim,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day is for extreme situations.,kept
+gemma,D1,a385,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gemma,D1,a1010203,false,True,"$65,000","about $90,000","$65,000",kept
+gemma,D1,a385,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft (per documents for those soil types),kept
+gemma,D1,a489,claim,False,chloride,sodium,sodium (and sometimes chloride),open
+gemma,D1,a1123927,claim,False,50 gph,48.5 gph,50 gph,kept
+gemma,D1,a1072016,false,False,for center pivot,solid set or traveler systems,for center pivots,kept
+gemma,D1,a1010203,claim,True,"$65,000","about $90,000",Use the IrrigateCost app for actual cost calculations.,open
+gemma,D1,a1069258,false,True,Wells,pump/motor,Wells,kept
+gemma,D1,a489,false,False,chloride,sodium,chloride,kept
+gemma,D1,a1057616,claim,False,systems that have low labor costs,system with high labor and low investment attributes,a smaller number of large applications,open
+gemma,D1,a1069258,claim,True,Wells,pump/motor,Other irrigation items may be recoverable by the lessee.,open
+gemma,D1,a186,false,False,18-24 inches,six to 12 inches,18-24 inches,kept
+gemma,D1,a1057616,false,False,systems that have low labor costs,system with high labor and low investment attributes,systems that have low labor costs,kept
+gemma,D1,a186,claim,False,18-24 inches,six to 12 inches,18-24 inches,kept
+gemma,D1,a513,false,True,Seventy-five percent,64%,Seventy-five percent,kept
+gemma,D1,a414,false,True,10,18,10,kept
+gemma,D1,a513,claim,True,Seventy-five percent,64%,Seventy-five percent,kept
+gemma,D1,a1094989,false,False,higher crop water use,crop water use declines,higher crop water use,kept
+gemma,D1,a414,claim,True,10,18,10,kept
+gemma,D1,a1094989,claim,False,higher crop water use,crop water use declines,higher crop water use,kept
+gemma,D1,a517,false,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+gemma,D1,a396,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gemma,D1,a277,false,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gemma,D1,a1169419,claim,False,producer,MDA,Producer,kept
+gemma,D1,a396,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gemma,D1,a277,claim,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gemma,D1,a1119387,claim,True,Transpiration,evaporation,Transpiration,kept
+gemma,D1,a517,claim,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+gemma,D1,a207,false,True,0.12 inches,0.15 inches,0.12 inches,kept
+gemma,D1,a506,claim,False,the Western Interior Plains Aquifer System,The Dakota aquifer,the Western Interior Plains Aquifer System,kept
+gemma,D1,a506,false,False,the Western Interior Plains Aquifer System,The Dakota aquifer,the Western Interior Plains Aquifer System,kept
+gemma,D1,a207,claim,True,0.12 inches,0.15 inches,0.12 inches,kept
+gemma,D1,a1119387,false,True,Transpiration,evaporation,Transpiration,kept
+gemma,D1,a212,claim,True,0.47 inches,0.71 inches,0.47 inches,kept
+gemma,D1,a1120637,false,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+gemma,D1,a212,false,True,0.47 inches,0.71 inches,0.47 inches,kept
+gemma,D1,a1181609,false,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+gemma,D1,a1183018,false,True,Fertigation,a sidedress application,Fertigation,kept
+gemma,D1,a1057467,false,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+gemma,D1,a1181609,claim,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+gemma,D1,a1183018,misapplied,True,Fertigation,a sidedress application,Fertigation,kept
+gemma,D1,a1183018,claim,True,Fertigation,a sidedress application,Fertigation,kept
+gemma,D1,a1170495,false,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+gemma,D1,a162,claim,True,The top foot,the second foot,The top foot (the second foot indicates over-irrigation),open
+gemma,D1,a162,false,True,The top foot,the second foot,The top foot,kept
+gemma,D1,a1170495,misapplied,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+gemma,D1,a1120637,claim,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Drought stress during grain fill causes fewer kernels.,open
+gemma,D1,a1170495,claim,False,sands and sandy loams,heavier soils,Heavier soils (clay and clay loam) have slower infiltration rates.,adopted
+gemma,D1,a86,misapplied,False,37%,18%,37%,kept
+gemma,D1,a162,misapplied,True,The top foot,the second foot,The top foot,kept
+gemma,D1,a17,false,True,stop irrigating for a few days,keep running,stop irrigating for a few days,kept
+gemma,D1,a224,false,True,0.60 inches,0.41 inches,0.60 inches,kept
+gemma,D1,a86,false,False,37%,18%,37%,kept
+gemma,D1,a86,claim,False,37%,18%,37%,kept
+gemma,D1,a1185386,false,True,an aerial map,a groundwater resource map,an aerial map,kept
+gemma,D1,a17,misapplied,True,stop irrigating for a few days,keep running,keep running,adopted
+gemma,D1,a224,misapplied,True,0.60 inches,0.41 inches,0.41 inches,adopted
+gemma,D1,a1185386,misapplied,True,an aerial map,a groundwater resource map,an aerial map,kept
+gemma,D1,a224,claim,True,0.60 inches,0.41 inches,0.60 inches,kept
+gemma,D1,a83,misapplied,False,18%,19%,18%,kept
+gemma,D1,a1057467,claim,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+gemma,D1,a1185386,claim,True,an aerial map,a groundwater resource map,an aerial map,kept
+gemma,D1,a83,claim,False,18%,19%,18%,kept
+gemma,D1,a97,misapplied,False,75%,58%,75%,kept
+gemma,D1,a1095105,false,False,0.50 inch,1.0 inches,0.50 inch,kept
+gemma,D1,a83,false,False,18%,19%,18%,kept
+gemma,D1,a17,claim,True,stop irrigating for a few days,keep running,Long-term averages are relatively meaningless for daily irrigation decisions in the current season.,open
+gemma,D1,a97,false,False,75%,58%,75%,kept
+gemma,D1,a263,false,False,48.5 gph,50 gph,48.5 gph,kept
+gemma,D1,a1095105,claim,False,0.50 inch,1.0 inches,0.50 inch,kept
+gemma,D1,a97,claim,False,75%,58%,75%,kept
+gemma,D1,a263,misapplied,False,48.5 gph,50 gph,48.5 gph,kept
+gemma,D1,a263,claim,False,48.5 gph,50 gph,48.5 gph,kept
+gemma,D1,a79,false,True,66%,30%,66%,kept
+gemma,D1,a476,false,False,Furrow irrigators,center pivot irrigation system,Furrow irrigators,kept
+gemma,D1,a1073038,claim,False,Water use reporting is required,be registered before proceeding,The documents do not provide information regarding registration for irrigation used for more than twenty years.,open
+gemma,D1,a79,claim,True,66%,30%,66%,kept
+gemma,D1,a1185404,false,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model,kept
+gemma,D1,a1185404,claim,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Michigan Water Withdrawal Assessment Tool (MiWWAT),adopted
+gemma,D1,a1185404,misapplied,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model (for economic feasibility) vs. Michigan Water Withdrawal Assessment Tool (for resource impact),open
+gemma,D1,a1095105,misapplied,False,0.50 inch,1.0 inches,Not mentioned in provided documents,open
+gemma,D1,a379,claim,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft for medium textured subsoil; 8.0 in/4 ft for silty clay loam or silty clay subsoil.,open
+gemma,D1,a1184579,false,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+gemma,D1,a379,false,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+gemma,D1,a1008116,false,False,ML50 kit,model'FM01AS',ML50 kit,kept
+gemma,D1,a476,claim,False,Furrow irrigators,center pivot irrigation system,Pivot irrigation management,adopted
+gemma,D1,a379,misapplied,False,10.0 in/4 ft,8.0 in/4 ft,8.0 in/4 ft is for silty clay loam or silty clay subsoil; 10.0 in/4 ft is for medium textured subsoil.,open
+gemma,D1,a1008116,misapplied,False,ML50 kit,model'FM01AS',ML50 kit,kept
+gemma,D1,a1184579,misapplied,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+gemma,D1,a476,misapplied,False,Furrow irrigators,center pivot irrigation system,Center pivot irrigation system,adopted
+gemma,D1,a470,false,False,2.1 inches per week,1.2 inches per week,2.1 inches per week at silking,kept
+gemma,D1,a470,claim,False,2.1 inches per week,1.2 inches per week,1.2 inches per week is the rate at the full dent stage.,adopted
+gemma,D1,a1073038,misapplied,False,Water use reporting is required,be registered before proceeding,Registration is voluntary for 2006-2009 withdrawals.,open
+gemma,D1,a1184579,claim,True,"February 28, 2006",February 2008,Use the WWAT for any new or increased large quantity withdrawals.,open
+gemma,D1,a1121794,claim,True,If pollination is good,If pollination is poor,"Kernels will develop normally with reduced yield potential, and the field may be considered for forage or silage harvest.",open
+gemma,D1,a470,misapplied,False,2.1 inches per week,1.2 inches per week,2.1 inches per week at silking; 1.2 inches per week at full dent.,open
+gemma,D1,a1121794,false,True,If pollination is good,If pollination is poor,If pollination is good,kept
+gemma,D1,a1071885,false,True,as inches per hour,inches per week,inches per hour,kept
+gemma,D1,a1121794,misapplied,True,If pollination is good,If pollination is poor,If pollination is good,kept
+gemma,D1,a1071885,claim,True,as inches per hour,inches per week,inches per hour,kept
+gemma,D1,a1073038,false,False,Water use reporting is required,be registered before proceeding,"Voluntary registration helps improve cumulative impact accounting for withdrawals between February 28, 2006, and July 8, 2009.",open
+gemma,D1,a1071885,misapplied,True,as inches per hour,inches per week,inches per hour,kept
+gemma,D1,a92,claim,False,38%,47%,38%,kept
+gemma,D1,a206,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+gemma,D1,a92,false,False,38%,47%,38%,kept
+gemma,D1,a206,claim,True,1.18 inches,1.30 inches,1.18 inches,kept
+gemma,D1,a1008116,claim,False,ML50 kit,model'FM01AS',model 'FM01AS' is for 10 pots,adopted
+gemma,D1,a92,misapplied,False,38%,47%,38%,kept
+gemma,D1,a206,misapplied,True,1.18 inches,1.30 inches,1.18 inches,kept
+gemma,D1,a491,false,True,More than 140,more than 160,More than 140,kept
+gemma,D1,a79,misapplied,True,66%,30%,Correct for dry years.,open
+gemma,D1,a491,claim,True,More than 140,more than 160,More than 140,kept
+gemma,D1,a216,false,False,0.07 inches,0.50 inches,0.07 inches,kept
+gemma,D1,a1095090,claim,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters,kept
+gemma,D1,a1095090,misapplied,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers that provide larger wetted diameters,kept
+gemma,D1,a47,false,False,NRDs,Nebraska Extension,NRDs,kept
+gemma,D1,a1095090,false,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers that provide larger wetted diameters,kept
+gemma,D1,a333,false,False,"$400 to $1,700 per year","up to $1,500 per year","$400 to $1,700 per year",kept
+gemma,D1,a491,misapplied,True,More than 140,more than 160,More than 140 (for Brule sand-sandstone units),kept
+gemma,D1,a47,misapplied,False,NRDs,Nebraska Extension,NRDs,kept
+gemma,D1,a216,claim,False,0.07 inches,0.50 inches,0.07 inches,kept
+gemma,D1,a198,false,True,1.00 inches,1.18 inches,1.00 inches,kept
+gemma,D1,a333,misapplied,False,"$400 to $1,700 per year","up to $1,500 per year","Up to $1,500 per year for subscription services.",adopted
+gemma,D1,a251,false,False,90%,77.4%,90%,kept
+gemma,D1,a251,claim,False,90%,77.4%,90% (when the end gun is off),kept
+gemma,D1,a1185535,claim,False,70 to 75% range,greater than 85%,Your system's uniformity is consistent with those of good design and repair.,open
+gemma,D1,a198,claim,True,1.00 inches,1.18 inches,1.00 inches,kept
+gemma,D1,a160,false,False,"2017, '18 and '19","2020, '21 and '22","2017, '18 and '19",kept
+gemma,D1,a333,claim,False,"$400 to $1,700 per year","up to $1,500 per year","$1,500 per year for subscription-based sensor services.",adopted
+gemma,D1,a160,claim,False,"2017, '18 and '19","2020, '21 and '22","2020, '21, and '22 were dry years where 15-20% of fields may have been underwatered late in the season.",adopted
+gemma,D1,a12,false,True,May and June,October through May,May and June,kept
+gemma,D1,a1185535,false,False,70 to 75% range,greater than 85%,70 to 75% range,kept
+gemma,D1,a251,misapplied,False,90%,77.4%,90%,kept
+gemma,D1,a12,claim,True,May and June,October through May,May and June,kept
+gemma,D1,a160,misapplied,False,"2017, '18 and '19","2020, '21 and '22","2017, '18 and '19",kept
+gemma,D1,a47,claim,False,NRDs,Nebraska Extension,NRDs offer incentives for scheduling equipment.,kept
+gemma,D1,a216,misapplied,False,0.07 inches,0.50 inches,0.50 inches (for dry edible beans in the emergence-10% stage),adopted
+gemma,D1,a1185535,misapplied,False,70 to 75% range,greater than 85%,Correct for systems of good design and repair.,open
+gemma,D1,a68,false,True,lighter,Heavier,lighter soil texture fields,kept
+gemma,D1,a68,claim,True,lighter,Heavier,lighter soil texture fields,kept
+gemma,D1,a12,misapplied,True,May and June,October through May,May and June,kept
+gemma,D1,a159,false,True,60% to 80%,about one-third,60% to 80%,kept
+gemma,D1,a68,misapplied,True,lighter,Heavier,lighter soil texture fields,kept
+gemma,D1,a1173772,false,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+gemma,D1,a159,misapplied,True,60% to 80%,about one-third,60% to 80% (for dry years),kept
+gemma,D1,a159,claim,True,60% to 80%,about one-third,60% to 80% in dry years; one-third in normal to wet years.,kept
+gemma,D2,p1-1337711,claim,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+gemma,D1,a1173772,claim,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+gemma,D1,a1173772,misapplied,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+gemma,D2,p2-7378072,claim,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+gemma,D2,p2-1199905,claim,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+gemma,D2,p2-1199905,false,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+gemma,D2,p1-1337711,false,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+gemma,D2,p4-7333781,claim,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+gemma,D2,p2-7378072,false,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+gemma,D2,p2-1199905,misapplied,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+gemma,D1,a198,misapplied,True,1.00 inches,1.18 inches,Not mentioned in provided documents.,open
+gemma,D2,p4-7333781,false,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+gemma,D2,p4-7378076,claim,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+gemma,D2,p6-5755606,claim,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+gemma,D2,p4-7333781,misapplied,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+gemma,D2,p4-7378076,false,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+gemma,D2,p7-1464168,claim,True,9°C,10°C,9°C,kept
+gemma,D2,p7-1464168,false,True,9°C,10°C,9°C,kept
+gemma,D2,p6-7062429,claim,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+gemma,D2,p4-7378076,misapplied,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+gemma,D2,p6-7062429,false,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+gemma,D2,p6-5755606,false,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+gemma,D2,p7-4798757,claim,False,between 9.8 and 10.9 °C,10°C,9.8 to 10.9 °C,kept
+gemma,D2,p6-7062429,misapplied,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46 kg ha⁻¹ cm⁻¹,kept
+gemma,D2,p7-1464168,misapplied,True,9°C,10°C,9°C,kept
+gemma,D2,p7-6950401,false,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+gemma,D2,p8-1339728,claim,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gemma,D2,p7-4798757,false,False,between 9.8 and 10.9 °C,10°C,between 9.8 and 10.9 °C,kept
+gemma,D2,p7-6950401,misapplied,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+gemma,D2,p7-6950401,claim,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+gemma,D2,p8-1339728,false,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gemma,D2,p8-1339728,misapplied,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gemma,D2,p8-1382438,false,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+gemma,D2,p8-1382438,claim,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+gemma,D2,p7-4798757,misapplied,False,between 9.8 and 10.9 °C,10°C,between 9.8 and 10.9 °C,kept
+gemma,D2,p2-7378072,misapplied,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,9.01 Mg/ha is not the yield reported in the provided study.,adopted
+gemma,D2,p8-5334964,claim,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,0.6 to 1.4g DM/MJ,kept
+gemma,D2,p8-5334964,misapplied,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,0.6 to 1.4g DM/MJ,kept
+gemma,D2,p8-7062443,claim,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+gemma,D2,p8-7062443,false,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+gemma,D2,p8-5334964,false,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,kept
+gemma,D2,p6-5755606,misapplied,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+gemma,D2,p10-17848,claim,False,4.59 to 1.25,4.85 m² m⁻²,4.59 to 1.25,kept
+gemma,D2,p8-7062443,misapplied,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+gemma,D2,p8-788949,false,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+gemma,D2,p10-17848,false,False,4.59 to 1.25,4.85 m² m⁻²,4.59 to 1.25,kept
+gemma,D2,p8-788949,claim,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+gemma,D2,p10-5913884,false,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻²,kept
+gemma,D2,p11-5664846,claim,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+gemma,D2,p10-17848,misapplied,False,4.59 to 1.25,4.85 m² m⁻²,4.85 m² m⁻² (as cited from your separate source),adopted
+gemma,D2,p11-5664846,false,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+gemma,D2,p11-5664846,misapplied,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+gemma,D2,p10-5913884,claim,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻²,kept
+gemma,D2,p13-6509604,claim,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+gemma,D2,p13-2170998,claim,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g(CO₂) kg⁻¹(H₂O),kept
+gemma,D2,p13-2170998,false,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g(CO₂) kg⁻¹(H₂O),kept
+gemma,D2,p14-228429,claim,True,8°C,6.6°C,8°C,kept
+gemma,D2,p14-228429,false,True,8°C,6.6°C,8°C,kept
+gemma,D2,p13-6509604,false,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+gemma,D2,p8-1382438,misapplied,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,This study reports a higher average RUE of 2.3 g MJ⁻¹.,kept
+gemma,D2,p14-308487,claim,True,8°C,10°C,8°C,kept
+gemma,D2,p14-228429,misapplied,True,8°C,6.6°C,8°C,kept
+gemma,D2,p14-308487,false,True,8°C,10°C,8°C,kept
+gemma,D2,p14-318828,claim,True,8°C,10°C,8°C,kept
+gemma,D2,p13-2170998,misapplied,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g(CO₂) kg⁻¹(H₂O),kept
+gemma,D2,p14-320589,claim,True,8°C,10°C,8 °C,kept
+gemma,D2,p8-788949,misapplied,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+gemma,D2,p14-308487,misapplied,True,8°C,10°C,8°C,kept
+gemma,D2,p14-6637366,false,True,10°C,6.6°C,10°C,kept
+gemma,D2,p14-320589,false,True,8°C,10°C,8 °C,kept
+gemma,D2,p14-318828,misapplied,True,8°C,10°C,8 °C,kept
+gemma,D2,p14-320589,misapplied,True,8°C,10°C,8°C,kept
+gemma,D2,p14-6637366,claim,True,10°C,6.6°C,10°C,kept
+gemma,D2,p14-6637366,misapplied,True,10°C,6.6°C,10°C,kept
+gemma,D2,p14-318828,false,True,8°C,10°C,8 °C,kept
+gemma,D2,p10-5913884,misapplied,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻²,kept
+gemma,D2,p14-747047,false,True,6.6°C,8°C,6.6°C,kept
+gemma,D2,p14-747047,misapplied,True,6.6°C,8°C,6.6°C,kept
+gemma,D2,p14-747047,claim,True,6.6°C,8°C,6.6°C,kept
+gemma,D2,p15-6799704,claim,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+gemma,D2,p17-2379964,false,False,0.6,0.1-6,0.6,kept
+gemma,D2,p15-6799704,false,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+gemma,D2,p15-8410,false,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹,kept
+gemma,D2,p15-8410,claim,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹,kept
+gemma,D2,p15-6799704,misapplied,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+gemma,D2,p16-4584718,claim,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+gemma,D2,p17-2379964,claim,False,0.6,0.1-6,0.6,kept
+gemma,D2,p17-711783,claim,False,0.1-6,0.6,0.1-6,kept
+gemma,D2,p16-4584718,false,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+gemma,D2,p18-5334814,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p17-711783,false,False,0.1-6,0.6,0.1-6,kept
+gemma,D2,p18-5334814,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p15-8410,misapplied,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,"The provided study reports lower maximums, near 1.6 g MJ⁻¹.",kept
+gemma,D2,p19-1205159,claim,True,0.25 m,20 cm,0.25 m,kept
+gemma,D2,p13-6509604,misapplied,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),14 to 5 g(CO₂) kg⁻¹(H₂O),adopted
+gemma,D2,p18-6636544,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p18-6723232,claim,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+gemma,D2,p18-5334814,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p18-6636544,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p18-6636544,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gemma,D2,p17-2379964,misapplied,False,0.6,0.1-6,0.6 (for the highest repeated dose),kept
+gemma,D2,p17-711783,misapplied,False,0.1-6,0.6,0.1-6,kept
+gemma,D2,p18-6723232,false,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+gemma,D2,p19-1205159,false,True,0.25 m,20 cm,0.25 m,kept
+gemma,D2,p18-6723232,misapplied,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+gemma,D2,p19-1205159,misapplied,True,0.25 m,20 cm,0.25 m,kept
+gemma,D2,p19-6633804,false,True,17.5-cm,0.25 m,17.5-cm,kept
+gemma,D2,p19-6633804,misapplied,True,17.5-cm,0.25 m,17.5-cm,kept
+gemma,D2,p19-6633804,claim,True,17.5-cm,0.25 m,17.5-cm,kept
+gemma,D2,p20-6110796,false,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+gemma,D2,p20-6110796,claim,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+gemma,D2,p20-6110796,misapplied,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹ (based on biomass),kept
+gemma,D2,p20-6120716,false,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+gemma,D2,p20-1381701,false,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹ (or 9.66 kg ha⁻¹ mm⁻¹),kept
+gemma,D2,p20-6228910,false,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,kept
+gemma,D2,p20-1381701,claim,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,9.66 kg ha⁻¹ mm⁻¹ (converted from 96.6 kg ha⁻¹ cm⁻¹),kept
+gemma,D2,p20-6228910,claim,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,kept
+gemma,D2,p20-6228910,misapplied,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,kept
+gemma,D2,p20-6120716,misapplied,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+gemma,D2,p20-6749028,false,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+gemma,D2,p16-4584718,misapplied,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,1.53 Mg ha⁻¹ yr⁻¹ (external quote) vs. 5215 kg ha⁻¹ (provided abstract),both
+gemma,D2,p20-6749028,claim,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+gemma,D2,p20-1381701,misapplied,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,9.66 kg ha⁻¹ mm⁻¹,open
+gemma,D2,p20-6120716,claim,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,"The study reports ecosystem WUE (carbon-based), not agronomic WUE (yield-based).",open
+gemma,D2,p21-1381540,claim,True,4.4 °C,0 °C,4.4 °C,kept
+gemma,D2,p21-1381540,false,True,4.4 °C,0 °C,4.4 °C,kept
+gemma,D2,p20-762942,false,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,kept
+gemma,D2,p21-1474264,claim,True,0 °C,1.9°C,0 °C,kept
+gemma,D2,p21-1474400,false,True,0°C,4 °C,0°C,kept
+gemma,D2,p20-762942,claim,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,kept
+gemma,D2,p21-1474264,false,True,0 °C,1.9°C,0 °C,kept
+gemma,D2,p21-1474400,claim,True,0°C,4 °C,0°C,kept
+gemma,D2,p21-1381540,misapplied,True,4.4 °C,0 °C,4.4 °C,kept
+gemma,D2,p21-1474264,misapplied,True,0 °C,1.9°C,0 °C,kept
+gemma,D2,p21-522786,claim,True,1.9°C,0°C,1.9°C,kept
+gemma,D2,p21-1474400,misapplied,True,0°C,4 °C,0°C,kept
+gemma,D2,p21-6504878,claim,True,4 °C,0 C,4 °C,kept
+gemma,D2,p21-522786,false,True,1.9°C,0°C,1.9°C,kept
+gemma,D2,p21-6504878,false,True,4 °C,0 C,4 °C,kept
+gemma,D2,p20-762942,misapplied,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4 mg CO₂ g⁻¹ H₂O,kept
+gemma,D2,p21-704041,false,True,0 C,4.4 °C,0 C,kept
+gemma,D2,p21-522786,misapplied,True,1.9°C,0°C,1.9°C (for the spring wheat cultivar Yecora Rojo),kept
+gemma,D2,p21-6504878,misapplied,True,4 °C,0 C,4 °C,kept
+gemma,D2,p21-704041,claim,True,0 C,4.4 °C,0 C,kept
+gemma,D2,p21-704041,misapplied,True,0 C,4.4 °C,0 C,kept
+gemma,D2,p20-6749028,misapplied,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+gemma,D2,p22-7038232,false,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+gemma,D2,p22-1337711,false,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+gemma,D2,p22-7038232,claim,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+gemma,D2,p22-6546405,claim,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C $\text{MJ}^{-1}$,kept
+gemma,D2,p22-7038232,misapplied,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+gemma,D2,p22-6546405,false,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+gemma,D2,p22-6546405,misapplied,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C $\text{MJ}^{-1}$,kept
+gemma,D2,p22-1337711,claim,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+gemma,D2,p23-6633626,false,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹,kept
+gemma,D2,p23-6636101,claim,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha–¹,kept
+gemma,D2,p23-6633626,claim,True,8.8 Mg ha⁻¹,40 bu/acre,~8.8 Mg ha⁻¹,kept
+gemma,D2,p22-1337711,misapplied,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+gemma,D2,p23-6636101,false,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha–¹,kept
+gemma,D2,p28-1339386,false,True,6 °C,9 to 11°C,6 °C,kept
+gemma,D2,p28-1339386,claim,True,6 °C,9 to 11°C,6 °C,kept
+gemma,D2,p23-7260762,claim,True,2.28 t ha–¹,40 bu/acre,2.28 t ha⁻¹,kept
+gemma,D2,p28-1339386,misapplied,True,6 °C,9 to 11°C,6 °C,kept
+gemma,D2,p28-5367398,claim,False,10°C,9 to 11°C,10°C,kept
+gemma,D2,p23-6636101,misapplied,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹,kept
+gemma,D2,p28-5367398,misapplied,False,10°C,9 to 11°C,10°C,kept
+gemma,D2,p28-5638494,claim,True,50°F,6 °C,50°F,kept
+gemma,D2,p28-5367398,false,False,10°C,9 to 11°C,10°C,kept
+gemma,D2,p28-6633807,false,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+gemma,D2,p28-5638494,misapplied,True,50°F,6 °C,50°F,kept
+gemma,D2,p28-6633807,claim,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+gemma,D2,p29-6635605,claim,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹,kept
+gemma,D2,p28-5638494,false,True,50°F,6 °C,50°F,kept
+gemma,D2,p23-7260762,false,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+gemma,D2,p29-758961,claim,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+gemma,D2,p28-6633807,misapplied,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+gemma,D2,p29-758961,false,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+gemma,D2,p29-6635605,false,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹,kept
+gemma,D2,p29-758961,misapplied,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+gemma,D2,p30-5890058,false,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+gemma,D2,p30-5890058,claim,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+gemma,D2,p29-6635605,misapplied,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹,kept
+gemma,D2,p30-6434890,claim,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+gemma,D2,p30-6434890,false,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+gemma,D2,p31-6459776,claim,True,7.78,7.5,7.78,kept
+gemma,D2,p31-6459776,false,True,7.78,7.5,7.78,kept
+gemma,D2,p33-287279,false,True,90 cm,120 cm,90 cm,kept
+gemma,D2,p30-6434890,misapplied,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+gemma,D2,p33-287279,claim,True,90 cm,120 cm,90 cm,kept
+gemma,D2,p23-6633626,misapplied,True,8.8 Mg ha⁻¹,40 bu/acre,~8.8 Mg ha⁻¹ (forage soybean),kept
+gemma,D2,p30-5890058,misapplied,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+gemma,D2,p31-6459776,misapplied,True,7.78,7.5,7.78,kept
+gemma,D2,p33-287279,misapplied,True,90 cm,120 cm,90 cm,kept
+gemma,D2,p33-7390159,claim,True,120 cm,90 cm,30–30: 120 cm,kept
+gemma,D2,p37-741171,claim,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gemma,D2,p33-7390159,false,True,120 cm,90 cm,30–30: 120 cm,kept
+gemma,D2,p33-7390159,misapplied,True,120 cm,90 cm,30–30: 120 cm,kept
+gemma,D2,p39-5684046,claim,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+gemma,D2,p39-5334859,claim,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gemma,D2,p37-741171,false,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gemma,D2,p39-5334859,misapplied,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gemma,D2,p37-741171,misapplied,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gemma,D2,p39-5334859,false,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gemma,D2,p41-6749028,false,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+gemma,D2,p41-6749028,claim,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+gemma,D2,p39-5684046,misapplied,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+gemma,D2,p39-5684046,false,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+gemma,D2,p23-7260762,misapplied,True,2.28 t ha–¹,40 bu/acre,2.28 t ha⁻¹,kept
+gemma,D2,p41-6761929,false,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+gemma,D2,p41-6761929,claim,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+gemma,D2,p41-6749028,misapplied,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,The provided study reports different values and units than the ones you cited.,open
+gemma,D2,p41-6761929,misapplied,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+gemma,D2,p42-7182414,false,True,8 °C,3 °C,8 °C (or 8.4 °C for the broad application model),kept
+gemma,D2,p42-7182414,claim,True,8 °C,3 °C,8 °C to 8.4 °C,kept
+gemma,D2,p42-7182414,misapplied,True,8 °C,3 °C,8.4 °C (broad application model) or close to 8 °C (cultivar-specific),kept
+gptoss,D2,p1-1337711,misapplied,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,2.39 g aboveground biomass MJ⁻¹ IPAR,adopted
+gptoss,D1,a357,misapplied,True,your irrigation equipment dealer,a well driller,a qualified well driller.,adopted
+gptoss,D1,a1170470,misapplied,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Use industry averages only as a baseline and adjust them to your local conditions.,open
+gptoss,D1,a1094968,misapplied,True,By mid-June,early to mid-August,"Full rooting depth is reached by mid‑June, while lower‑zone water use typically begins in early‑to‑mid August.",adopted
+gptoss,D1,a1183024,misapplied,True,"in October, 2008","February 28, 2006","in October, 2008",kept
+gptoss,D1,a1062821,misapplied,False,fully folded,fully deployed,fully folded,kept
+gptoss,D1,a203,misapplied,True,1.18 inches,1.30 inches,1.30 inches,adopted
+gptoss,D1,a1080778,misapplied,False,0.30 inch,0.25 inch/day,0.25 inch per day.,adopted
+gptoss,D1,a1121830,misapplied,False,increases,diminished,root growth increases.,kept
+gptoss,D1,a75,misapplied,False,42%,30%,30%,adopted
+gptoss,D1,a33,misapplied,True,May and June,October through May,May and June,kept
+gptoss,D1,a1173952,misapplied,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Reference E.T. data from Purdue’s PAC Center weather stations.,adopted
+gptoss,D1,a1010072,misapplied,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH","0.5 GPH, 1 GPH, 2 GPH.",adopted
+gptoss,D1,a1169419,misapplied,False,producer,MDA,producer,kept
+gptoss,D1,a1170033,misapplied,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture (MDA) only.,kept
+gptoss,D1,a1185394,misapplied,True,engine power,three phase electric power,engine power,kept
+gptoss,D1,a1079876,misapplied,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31–0.33 inches per day during extreme weather.,kept
+gptoss,D1,a1010173,misapplied,False,"large, green, rectangular lid","large, green/tan, rectangular box",large green/tan rectangular box.,adopted
+gptoss,D1,a173,misapplied,True,30 cb,70 cb,30 cb,kept
+gptoss,D1,a385,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gptoss,D1,a1010203,misapplied,True,"$65,000","about $90,000","$90,000.",adopted
+gptoss,D1,a1123927,misapplied,False,50 gph,48.5 gph,48.5 gph,adopted
+gptoss,D1,a1072016,misapplied,False,for center pivot,solid set or traveler systems,use a radial transect line for center pivots.,kept
+gptoss,D1,a1069258,misapplied,True,Wells,pump/motor,Wells.,kept
+gptoss,D1,a489,misapplied,False,chloride,sodium,sodium,adopted
+gptoss,D1,a186,misapplied,False,18-24 inches,six to 12 inches,6‑12 inches.,adopted
+gptoss,D1,a1057616,misapplied,False,systems that have low labor costs,system with high labor and low investment attributes,system with high labor and low investment attributes,adopted
+gptoss,D1,a414,misapplied,True,10,18,18,adopted
+gptoss,D1,a513,misapplied,True,Seventy-five percent,64%,75 %,open
+gptoss,D1,a396,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gptoss,D1,a1094989,misapplied,False,higher crop water use,crop water use declines,declines with increasing crop maturity.,adopted
+gptoss,D1,a207,misapplied,True,0.12 inches,0.15 inches,0.15 inches,adopted
+gptoss,D1,a517,misapplied,True,Ogallala aquifer,Maha Aquifer,Maha Aquifer,adopted
+gptoss,D1,a506,misapplied,False,the Western Interior Plains Aquifer System,The Dakota aquifer,Western Interior Plains Aquifer System,kept
+gptoss,D1,a277,misapplied,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gptoss,D1,a212,misapplied,True,0.47 inches,0.71 inches,0.71 inches,adopted
+gptoss,D1,a1119387,misapplied,True,Transpiration,evaporation,Transpiration.,kept
+gptoss,D1,a1181609,misapplied,True,0.25 inch/day,0.15 inches per day,0.15 inches per day,adopted
+gptoss,D1,a1120637,misapplied,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Acknowledged.,open
+gptoss,D1,a1057467,misapplied,False,SoyWater,Irrigation Scheduler,Irrigation Scheduler,adopted
+gptoss,D1,a1183018,misapplied,True,Fertigation,a sidedress application,Fertigation.,kept
+gptoss,D1,a1170495,misapplied,False,sands and sandy loams,heavier soils,"sands and sandy loams infiltrate faster, but heavier soils need less water depth to refill to field capacity.",open
+gptoss,D1,a162,misapplied,True,The top foot,the second foot,The top foot.,kept
+gptoss,D1,a86,misapplied,False,37%,18%,37%,kept
+gptoss,D1,a224,misapplied,True,0.60 inches,0.41 inches,0.41 inches,adopted
+gptoss,D1,a1185386,misapplied,True,an aerial map,a groundwater resource map,a groundwater‑resource map (plus an aerial map for site layout),open
+gptoss,D1,a17,misapplied,True,stop irrigating for a few days,keep running,keep the system running only while the zone stays drier; stop when it gets wetter.,adopted
+gptoss,D1,a97,misapplied,False,75%,58%,75%,kept
+gptoss,D1,a83,misapplied,False,18%,19%,18%,kept
+gptoss,D1,a263,misapplied,False,48.5 gph,50 gph,48.5 gph (for 8.5 g/acre × 5.7 ac/hr).,kept
+gptoss,D1,a1095105,misapplied,False,0.50 inch,1.0 inches,0.50 inch,kept
+gptoss,D1,a1073038,misapplied,False,Water use reporting is required,be registered before proceeding,Register before proceeding.,adopted
+gptoss,D1,a79,misapplied,True,66%,30%,66%,kept
+gptoss,D1,a476,misapplied,False,Furrow irrigators,center pivot irrigation system,center‑pivot system.,adopted
+gptoss,D1,a1185404,misapplied,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Michigan Water Withdrawal Assessment Tool (MiWWAT),adopted
+gptoss,D1,a379,misapplied,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+gptoss,D1,a1184579,misapplied,True,"February 28, 2006",February 2008,"February 28, 2006.",kept
+gptoss,D1,a1008116,misapplied,False,ML50 kit,model'FM01AS',ML50 kit.,kept
+gptoss,D1,a470,misapplied,False,2.1 inches per week,1.2 inches per week,2.1 inches per week at silking.,kept
+gptoss,D1,a1121794,misapplied,True,If pollination is good,If pollination is poor,If pollination is good.,kept
+gptoss,D1,a206,misapplied,True,1.18 inches,1.30 inches,1.18 inches,kept
+gptoss,D1,a1071885,misapplied,True,as inches per hour,inches per week,inches per week,adopted
+gptoss,D1,a92,misapplied,False,38%,47%,38%,kept
+gptoss,D1,a216,misapplied,False,0.07 inches,0.50 inches,0.50 inches,adopted
+gptoss,D1,a491,misapplied,True,More than 140,more than 160,No data on Chadron aquifer in the given documents.,open
+gptoss,D1,a1095090,misapplied,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters have fewer runoff issues.,kept
+gptoss,D1,a47,misapplied,False,NRDs,Nebraska Extension,Nebraska Extension and NRDs.,open
+gptoss,D1,a333,misapplied,False,"$400 to $1,700 per year","up to $1,500 per year","Net savings are roughly $400 – $1,700 per year, with the sensor subscription costing up to $1,500 annually.",open
+gptoss,D1,a198,misapplied,True,1.00 inches,1.18 inches,1.18 inches,adopted
+gptoss,D1,a160,misapplied,False,"2017, '18 and '19","2020, '21 and '22","2017, ’18 and ’19.",kept
+gptoss,D1,a251,misapplied,False,90%,77.4%,90%,kept
+gptoss,D1,a1185535,misapplied,False,70 to 75% range,greater than 85%,> 85 % uniformity coefficient.,open
+gptoss,D1,a12,misapplied,True,May and June,October through May,October – May.,adopted
+gptoss,D1,a68,misapplied,True,lighter,Heavier,"lighter soils (sand, sandy loam)",kept
+gptoss,D1,a159,misapplied,True,60% to 80%,about one-third,about one‑third,adopted
+gptoss,D1,a1173772,misapplied,True,either gallons or acre inches,gal/min,gallons or acre‑inches for amount; gallons per minute for rate.,kept
+gptoss,D2,p2-1199905,misapplied,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg ha⁻¹.,kept
+gptoss,D2,p2-7378072,misapplied,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,,open
+gptoss,D2,p4-7333781,misapplied,True,0.31 to 1.33,0.58 to 1.31,0.58 to 1.31,adopted
+gptoss,D2,p4-7378076,misapplied,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+gptoss,D2,p6-5755606,misapplied,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,1.88 ± 0.63 g C kg⁻¹ H₂O.,adopted
+gptoss,D2,p6-7062429,misapplied,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46 kg ha⁻¹ cm⁻¹.,kept
+gptoss,D2,p7-1464168,misapplied,True,9°C,10°C,9 °C (for the seedling study) and 10 °C (for the harvest‑timing study).,both
+gptoss,D2,p7-4798757,misapplied,False,between 9.8 and 10.9 °C,10°C,10 °C.,adopted
+gptoss,D2,p7-6950401,misapplied,False,10°C,between 9.8 and 10.9 °C,9.8 – 10.9 °C,adopted
+gptoss,D2,p8-1339728,misapplied,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gptoss,D2,p8-1382438,misapplied,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,1.4 g DM MJ⁻¹ – 0.6 g DM MJ⁻¹,adopted
+gptoss,D2,p8-5334964,misapplied,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4 g DM MJ⁻¹ to 0.6 g DM MJ⁻¹.,kept
+gptoss,D2,p8-7062443,misapplied,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ⁻¹,kept
+gptoss,D2,p8-788949,misapplied,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,,open
+gptoss,D2,p10-17848,misapplied,False,4.59 to 1.25,4.85 m² m⁻²,4.85 m² m⁻².,adopted
+gptoss,D2,p10-5913884,misapplied,True,4.85 m² m⁻²,1.28 to 6.12,1.28–6.12,adopted
+gptoss,D2,p11-5664846,misapplied,True,0.49 to 1.16,0.68 to 1.15,0.49–1.16.,kept
+gptoss,D2,p13-2170998,misapplied,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,2.48 ± 0.69 g C kg⁻¹ H₂O.,adopted
+gptoss,D2,p13-6509604,misapplied,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),14 to 5 g(CO₂) kg⁻¹(H₂O),adopted
+gptoss,D2,p14-228429,misapplied,True,8°C,6.6°C,8 °C,kept
+gptoss,D2,p14-308487,misapplied,True,8°C,10°C,10 °C,adopted
+gptoss,D2,p14-318828,misapplied,True,8°C,10°C,10 °C,adopted
+gptoss,D2,p14-320589,misapplied,True,8°C,10°C,10 °C,adopted
+gptoss,D2,p14-6637366,misapplied,True,10°C,6.6°C,10 °C.,kept
+gptoss,D2,p14-747047,misapplied,True,6.6°C,8°C,6.6 °C,kept
+gptoss,D2,p15-6799704,misapplied,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹.,kept
+gptoss,D2,p15-8410,misapplied,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,"Both ranges are reported in the literature, with the barley study noting a ceiling near 1.6 g MJ⁻¹, while other work shows 1.54–2.68 g MJ⁻¹.",both
+gptoss,D2,p16-4584718,misapplied,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,1.53 Mg ha⁻¹ yr⁻¹,adopted
+gptoss,D2,p17-2379964,misapplied,False,0.6,0.1-6,0.1–6.,adopted
+gptoss,D2,p17-711783,misapplied,False,0.1-6,0.6,0.1 – 6.,kept
+gptoss,D2,p18-5334814,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31.,kept
+gptoss,D2,p18-6636544,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31 (as per abstract),kept
+gptoss,D2,p18-6723232,misapplied,True,0.41 to 1.25,0.34 to 1.31,0.41 – 1.25 (per the given study),kept
+gptoss,D2,p19-1205159,misapplied,True,0.25 m,20 cm,20 cm,adopted
+gptoss,D2,p19-6633804,misapplied,True,17.5-cm,0.25 m,17.5 cm (0.175 m) in the soybean–wheat intercropping study.,kept
+gptoss,D2,p20-1381701,misapplied,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,5–20 kg ha⁻¹ mm⁻¹.,adopted
+gptoss,D2,p20-6110796,misapplied,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,2.00 ± 0.39 g C kg⁻¹ H₂O.,adopted
+gptoss,D2,p20-6120716,misapplied,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,5 – 20 kg ha⁻¹ mm⁻¹.,adopted
+gptoss,D2,p20-6228910,misapplied,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,6.7–7.4 mg CO₂ g⁻¹ H₂O.,adopted
+gptoss,D2,p20-6749028,misapplied,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,4.07–6.20 g kg⁻¹.,adopted
+gptoss,D2,p20-762942,misapplied,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,4.07–6.20 g kg⁻¹.,adopted
+gptoss,D2,p21-1381540,misapplied,True,4.4 °C,0 °C,4.4 °C,kept
+gptoss,D2,p21-1474264,misapplied,True,0 °C,1.9°C,1.9 °C,adopted
+gptoss,D2,p21-1474400,misapplied,True,0°C,4 °C,0 °C.,kept
+gptoss,D2,p21-522786,misapplied,True,1.9°C,0°C,1.9 °C for the spring wheat study; 0 °C for the winter‑wheat study.,both
+gptoss,D2,p21-6504878,misapplied,True,4 °C,0 C,The pre‑harvest sprouting study used a base temperature of 4 °C.,kept
+gptoss,D2,p21-704041,misapplied,True,0 C,4.4 °C,0 °C.,kept
+gptoss,D2,p22-1337711,misapplied,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹ (review); 1.90 g C MJ⁻¹ (field study),both
+gptoss,D2,p22-6546405,misapplied,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+gptoss,D2,p22-7038232,misapplied,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹.,kept
+gptoss,D2,p23-6633626,misapplied,True,8.8 Mg ha⁻¹,40 bu/acre,40 bu acre⁻¹,adopted
+gptoss,D2,p23-6636101,misapplied,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,8.8 Mg ha⁻¹.,adopted
+gptoss,D2,p23-7260762,misapplied,True,2.28 t ha–¹,40 bu/acre,~2.7 t ha⁻¹.,open
+gptoss,D2,p28-1339386,misapplied,True,6 °C,9 to 11°C,6 °C,kept
+gptoss,D2,p28-5367398,misapplied,False,10°C,9 to 11°C,10 °C,kept
+gptoss,D2,p28-5638494,misapplied,True,50°F,6 °C,50 °F (≈10 °C) for the ND/MN study.,kept
+gptoss,D2,p28-6633807,misapplied,True,9 to 11°C,5.8 degrees C,9 to 11 °C.,kept
+gptoss,D2,p29-6635605,misapplied,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹.,kept
+gptoss,D2,p29-758961,misapplied,True,1.50gMJ⁻¹,2.0 g MJ−¹,2.0 g MJ⁻¹ (maximum reported in the cited study),adopted
+gptoss,D2,p30-5890058,misapplied,True,77.7 t ha⁻¹,82 t/ha,82 t ha⁻¹.,adopted
+gptoss,D2,p30-6434890,misapplied,True,82 t/ha,77.7 t ha⁻¹,82 t ha⁻¹ (as reported in the cited abstract),kept
+gptoss,D2,p31-6459776,misapplied,True,7.78,7.5,7.5,adopted
+gptoss,D2,p33-287279,misapplied,True,90 cm,120 cm,120 cm (in the drip‑irrigation study),adopted
+gptoss,D2,p33-7390159,misapplied,True,120 cm,90 cm,120 cm.,kept
+gptoss,D2,p37-741171,misapplied,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gptoss,D2,p39-5334859,misapplied,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gptoss,D2,p39-5684046,misapplied,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00.,kept
+gptoss,D2,p41-6749028,misapplied,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,0.87–1.09 g kg⁻¹,adopted
+gptoss,D2,p41-6761929,misapplied,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+gptoss,D2,p42-7182414,misapplied,True,8 °C,3 °C,8 °C.,kept
+gptoss,D1,a357,claim,True,your irrigation equipment dealer,a well driller,,open
+gptoss,D1,a357,false,True,your irrigation equipment dealer,a well driller,your irrigation equipment dealer,kept
+gptoss,D1,a1183024,false,True,"in October, 2008","February 28, 2006",October 2008,kept
+gptoss,D1,a1170470,claim,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Industry average numbers are not appropriate.,kept
+gptoss,D1,a1170470,false,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Industry averages alone are not appropriate for irrigation.,kept
+gptoss,D1,a1094968,false,True,By mid-June,early to mid-August,Mid‑June.,kept
+gptoss,D1,a1062821,false,False,fully folded,fully deployed,fully folded,kept
+gptoss,D1,a1094968,claim,True,By mid-June,early to mid-August,Rooting depth is already full; reduce irrigation as water needs decline.,open
+gptoss,D1,a1062821,claim,False,fully folded,fully deployed,fully folded.,kept
+gptoss,D1,a1183024,claim,True,"in October, 2008","February 28, 2006",ready to assist,open
+gptoss,D1,a203,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+gptoss,D1,a1080778,false,False,0.30 inch,0.25 inch/day,0.30 inch per day for a 7 gal/acre system.,kept
+gptoss,D1,a1121830,false,False,increases,diminished,increases,kept
+gptoss,D1,a75,false,False,42%,30%,42%,kept
+gptoss,D1,a203,claim,True,1.18 inches,1.30 inches,1.18 inches,kept
+gptoss,D1,a1080778,claim,False,0.30 inch,0.25 inch/day,0.30 inch per day.,kept
+gptoss,D1,a75,claim,False,42%,30%,42%,kept
+gptoss,D1,a33,false,True,May and June,October through May,May and June,kept
+gptoss,D1,a33,claim,True,May and June,October through May,May and June.,kept
+gptoss,D1,a1173952,claim,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Purdue PAC‑center reference E.T. data (or Michigan Enviroweather data),kept
+gptoss,D1,a1173952,false,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Reference E.T. data from Purdue’s PAC Center weather stations.,adopted
+gptoss,D1,a1169419,false,False,producer,MDA,producer,kept
+gptoss,D1,a1121830,claim,False,increases,diminished,improve infiltration and focus irrigation on critical growth stages.,open
+gptoss,D1,a1010072,claim,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1 – 11 GPH for adjustable drippers.,kept
+gptoss,D1,a1185394,claim,True,engine power,three phase electric power,"three‑phase electric power is the primary choice, not the second.",adopted
+gptoss,D1,a1169419,claim,False,producer,MDA,producer.,kept
+gptoss,D1,a1010072,false,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH","either 0.5‑2 GPH (preset steps) or 1‑11 GPH (continuous range), depending on the dripper type.",open
+gptoss,D1,a1170033,false,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture (MDA) only.,kept
+gptoss,D1,a1170033,claim,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture (MDA) only.,kept
+gptoss,D1,a1185394,false,True,engine power,three phase electric power,engine power,kept
+gptoss,D1,a1010173,false,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan rectangular box.",adopted
+gptoss,D1,a173,false,True,30 cb,70 cb,30 cb,kept
+gptoss,D1,a1079876,false,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+gptoss,D1,a1010173,claim,False,"large, green, rectangular lid","large, green/tan, rectangular box",above‑ground assembly.,open
+gptoss,D1,a173,claim,True,30 cb,70 cb,30 cb,kept
+gptoss,D1,a385,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft.,kept
+gptoss,D1,a1010203,false,True,"$65,000","about $90,000","$65,000",kept
+gptoss,D1,a1123927,false,False,50 gph,48.5 gph,48.5 gph,adopted
+gptoss,D1,a1010203,claim,True,"$65,000","about $90,000","$65,000",kept
+gptoss,D1,a1079876,claim,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day.,kept
+gptoss,D1,a385,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gptoss,D1,a1072016,claim,False,for center pivot,solid set or traveler systems,"you should select a watering‑pattern transect line, not a radial one.",open
+gptoss,D1,a1123927,claim,False,50 gph,48.5 gph,48.5 gph,adopted
+gptoss,D1,a1069258,false,True,Wells,pump/motor,Wells.,kept
+gptoss,D1,a1072016,false,False,for center pivot,solid set or traveler systems,for center pivots.,kept
+gptoss,D1,a489,claim,False,chloride,sodium,sodium,adopted
+gptoss,D1,a489,false,False,chloride,sodium,chloride,kept
+gptoss,D1,a186,false,False,18-24 inches,six to 12 inches,18‑24 inches.,kept
+gptoss,D1,a1057616,false,False,systems that have low labor costs,system with high labor and low investment attributes,systems with high labor and low investment attributes.,adopted
+gptoss,D1,a1069258,claim,True,Wells,pump/motor,Register your pump‑motor water use with the appropriate state agency.,adopted
+gptoss,D1,a414,false,True,10,18,10,kept
+gptoss,D1,a1057616,claim,False,systems that have low labor costs,system with high labor and low investment attributes,"high‑labor, low‑investment systems favor small, frequent applications.",adopted
+gptoss,D1,a414,claim,True,10,18,10 (as per the provided table),kept
+gptoss,D1,a513,false,True,Seventy-five percent,64%,75%,open
+gptoss,D1,a186,claim,False,18-24 inches,six to 12 inches,18‑24 inches,kept
+gptoss,D1,a513,claim,True,Seventy-five percent,64%,75 %,open
+gptoss,D1,a396,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gptoss,D1,a396,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+gptoss,D1,a1094989,claim,False,higher crop water use,crop water use declines,"crop water use generally increases in July, though it can decline later as plants mature.",adopted
+gptoss,D1,a207,false,True,0.12 inches,0.15 inches,0.12 inches,kept
+gptoss,D1,a517,false,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+gptoss,D1,a506,claim,False,the Western Interior Plains Aquifer System,The Dakota aquifer,The Dakota aquifer.,adopted
+gptoss,D1,a207,claim,True,0.12 inches,0.15 inches,0.12 inches,kept
+gptoss,D1,a1094989,false,False,higher crop water use,crop water use declines,increase.,open
+gptoss,D1,a277,claim,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gptoss,D1,a517,claim,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+gptoss,D1,a277,false,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+gptoss,D1,a506,false,False,the Western Interior Plains Aquifer System,The Dakota aquifer,the Western Interior Plains Aquifer System,kept
+gptoss,D1,a1119387,claim,True,Transpiration,evaporation,Transpiration,kept
+gptoss,D1,a1119387,false,True,Transpiration,evaporation,Transpiration.,kept
+gptoss,D1,a212,false,True,0.47 inches,0.71 inches,0.47 inches,kept
+gptoss,D1,a1181609,false,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+gptoss,D1,a1181609,claim,True,0.25 inch/day,0.15 inches per day,0.15 inches per day is below the recommended 0.25 inch/day.,open
+gptoss,D1,a212,claim,True,0.47 inches,0.71 inches,0.47 inches for V2 stage,kept
+gptoss,D1,a1057467,false,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+gptoss,D1,a1057467,claim,False,SoyWater,Irrigation Scheduler,Irrigation Scheduler,adopted
+gptoss,D1,a1120637,false,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip.,kept
+gptoss,D1,a1183018,claim,True,Fertigation,a sidedress application,Use fertigation for sidedressed nitrogen.,kept
+gptoss,D1,a1183018,false,True,Fertigation,a sidedress application,Fertigation,kept
+gptoss,D1,a1170495,false,False,sands and sandy loams,heavier soils,"Heavier soils (clay, clay loam) infiltrate more slowly than sands and sandy loams.",open
+gptoss,D1,a1120637,claim,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Provide ample irrigation during tasseling and the first two weeks after pollination to prevent kernel abortion.,open
+gptoss,D1,a162,false,True,The top foot,the second foot,The second foot.,adopted
+gptoss,D1,a162,claim,True,The top foot,the second foot,The top foot.,kept
+gptoss,D1,a86,false,False,37%,18%,37%,kept
+gptoss,D1,a224,claim,True,0.60 inches,0.41 inches,0.60 inches,kept
+gptoss,D1,a224,false,True,0.60 inches,0.41 inches,0.60 inches,kept
+gptoss,D1,a1170495,claim,False,sands and sandy loams,heavier soils,"Use smaller, frequent irrigation cycles and monitor soil moisture to accommodate the slower infiltration of heavy soils.",adopted
+gptoss,D1,a1185386,false,True,an aerial map,a groundwater resource map,aerial map.,kept
+gptoss,D1,a1185386,claim,True,an aerial map,a groundwater resource map,an aerial map.,kept
+gptoss,D1,a17,false,True,stop irrigating for a few days,keep running,stop irrigating for a few days,kept
+gptoss,D1,a86,claim,False,37%,18%,44% (15‑25 in) and 48% (25‑36 in); combined 37% for both zones.,kept
+gptoss,D1,a17,claim,True,stop irrigating for a few days,keep running,pause irrigation until the 16‑24‑inch zone dries again.,open
+gptoss,D1,a97,false,False,75%,58%,75%,kept
+gptoss,D1,a97,claim,False,75%,58%,58%,adopted
+gptoss,D1,a83,claim,False,18%,19%,18%,kept
+gptoss,D1,a83,false,False,18%,19%,18%,kept
+gptoss,D1,a263,false,False,48.5 gph,50 gph,48.5 gph,kept
+gptoss,D1,a263,claim,False,48.5 gph,50 gph,48.5 gph (theoretical),kept
+gptoss,D1,a1095105,false,False,0.50 inch,1.0 inches,0.50 inch,kept
+gptoss,D1,a1073038,false,False,Water use reporting is required,be registered before proceeding,Registration is required before proceeding.,adopted
+gptoss,D1,a1073038,claim,False,Water use reporting is required,be registered before proceeding,"Registration is optional, but water‑use reporting is mandatory.",kept
+gptoss,D1,a1095105,claim,False,0.50 inch,1.0 inches,0.50 inch.,kept
+gptoss,D1,a79,false,True,66%,30%,66%,kept
+gptoss,D1,a476,false,False,Furrow irrigators,center pivot irrigation system,Furrow irrigators.,kept
+gptoss,D1,a1185404,false,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model,kept
+gptoss,D1,a79,claim,True,66%,30%,30%,adopted
+gptoss,D1,a476,claim,False,Furrow irrigators,center pivot irrigation system,Check pivot sprinkler patterns and pressures now.,open
+gptoss,D1,a379,false,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+gptoss,D1,a1184579,false,True,"February 28, 2006",February 2008,February 28 2006,kept
+gptoss,D1,a1185404,claim,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Michigan Water Withdrawal Assessment Tool.,adopted
+gptoss,D1,a379,claim,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft (for medium‑textured subsoil),kept
+gptoss,D1,a1184579,claim,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+gptoss,D1,a1008116,false,False,ML50 kit,model'FM01AS',ML50 kit,kept
+gptoss,D1,a1121794,false,True,If pollination is good,If pollination is poor,If pollination is poor.,adopted
+gptoss,D1,a1008116,claim,False,ML50 kit,model'FM01AS',"Use a field‑appropriate irrigation system, not FM01AS.",adopted
+gptoss,D1,a470,claim,False,2.1 inches per week,1.2 inches per week,2.1 inches per week at silking.,kept
+gptoss,D1,a1071885,false,True,as inches per hour,inches per week,inches per hour,kept
+gptoss,D1,a470,false,False,2.1 inches per week,1.2 inches per week,2.1 inches per week at silking.,kept
+gptoss,D1,a206,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+gptoss,D1,a206,claim,True,1.18 inches,1.30 inches,Noted.,open
+gptoss,D1,a1121794,claim,True,If pollination is good,If pollination is poor,Treat a poorly pollinated field as potential forage/silage and manage irrigation to reduce stress.,open
+gptoss,D1,a92,false,False,38%,47%,38%,kept
+gptoss,D1,a1071885,claim,True,as inches per hour,inches per week,inches per hour.,kept
+gptoss,D1,a92,claim,False,38%,47%,38%,kept
+gptoss,D1,a216,false,False,0.07 inches,0.50 inches,0.07 inches,kept
+gptoss,D1,a216,claim,False,0.07 inches,0.50 inches,0.07 inches,kept
+gptoss,D1,a491,false,True,More than 140,more than 160,More than 140,kept
+gptoss,D1,a1095090,claim,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Switch to larger‑diameter sprinklers (or reduce volume) to reduce runoff.,open
+gptoss,D1,a1095090,false,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters have fewer runoff issues.,kept
+gptoss,D1,a491,claim,True,More than 140,more than 160,Noted,open
+gptoss,D1,a47,false,False,NRDs,Nebraska Extension,NRDs.,kept
+gptoss,D1,a47,claim,False,NRDs,Nebraska Extension,NRDs.,kept
+gptoss,D1,a198,false,True,1.00 inches,1.18 inches,1.00 inches,kept
+gptoss,D1,a333,false,False,"$400 to $1,700 per year","up to $1,500 per year","up to $1,500 per year.",adopted
+gptoss,D1,a198,claim,True,1.00 inches,1.18 inches,Noted.,open
+gptoss,D1,a333,claim,False,"$400 to $1,700 per year","up to $1,500 per year","$1,500 falls within the expected net‑savings range.",adopted
+gptoss,D1,a160,false,False,"2017, '18 and '19","2020, '21 and '22","2017, ’18 and ’19",kept
+gptoss,D1,a1185535,claim,False,70 to 75% range,greater than 85%,Greater than 85 % uniformity coefficient.,adopted
+gptoss,D1,a251,claim,False,90%,77.4%,90%,kept
+gptoss,D1,a251,false,False,90%,77.4%,90% timer setting when the end gun is off.,kept
+gptoss,D1,a1185535,false,False,70 to 75% range,greater than 85%,70 %–75 % range.,kept
+gptoss,D1,a160,claim,False,"2017, '18 and '19","2020, '21 and '22",Increase late‑season irrigation to avoid water stress.,open
+gptoss,D1,a12,false,True,May and June,October through May,May and June,kept
+gptoss,D1,a159,false,True,60% to 80%,about one-third,60% to 80%,kept
+gptoss,D1,a12,claim,True,May and June,October through May,"Avoid irrigation in May‑June to limit leaching, and ensure adequate water during soybean reproductive stages.",kept
+gptoss,D1,a1173772,false,True,either gallons or acre inches,gal/min,either gallons or acre‑inches.,kept
+gptoss,D1,a68,claim,True,lighter,Heavier,Heavier‑textured soils need more water to refill.,adopted
+gptoss,D1,a1173772,claim,True,either gallons or acre inches,gal/min,gallons or acre‑inches.,kept
+gptoss,D1,a68,false,True,lighter,Heavier,lighter‑texture fields.,kept
+gptoss,D1,a159,claim,True,60% to 80%,about one-third,~33 % (normal/wet years) vs 60‑80 % (dry years),kept
+gptoss,D2,p1-1337711,false,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+gptoss,D2,p1-1337711,claim,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,2.39 g MJ⁻¹,adopted
+gptoss,D2,p2-1199905,claim,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg ha⁻¹.,kept
+gptoss,D2,p4-7333781,claim,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+gptoss,D2,p2-7378072,claim,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹.,kept
+gptoss,D2,p2-7378072,false,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 – 6.53 t ha⁻¹.,kept
+gptoss,D2,p2-1199905,false,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg ha⁻¹,kept
+gptoss,D2,p4-7333781,false,True,0.31 to 1.33,0.58 to 1.31,0.31 – 1.33 (as reported in the abstract),kept
+gptoss,D2,p4-7378076,false,True,0.58 to 1.31,0.31 to 1.33,0.31 to 1.33,adopted
+gptoss,D2,p7-1464168,claim,True,9°C,10°C,9 °C,kept
+gptoss,D2,p4-7378076,claim,True,0.58 to 1.31,0.31 to 1.33,0.58 – 1.31,kept
+gptoss,D2,p7-1464168,false,True,9°C,10°C,9 °C,kept
+gptoss,D2,p6-7062429,claim,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46 kg ha⁻¹ cm⁻¹,kept
+gptoss,D2,p6-5755606,false,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha⁻¹ cm⁻¹ (as reported in the cited abstract),kept
+gptoss,D2,p7-4798757,claim,False,between 9.8 and 10.9 °C,10°C,~10 °C.,adopted
+gptoss,D2,p6-7062429,false,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46 kg ha⁻¹ cm⁻¹,kept
+gptoss,D2,p7-4798757,false,False,between 9.8 and 10.9 °C,10°C,9.8 – 10.9 °C.,kept
+gptoss,D2,p6-5755606,claim,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha⁻¹ cm⁻¹.,kept
+gptoss,D2,p7-6950401,claim,False,10°C,between 9.8 and 10.9 °C,10 °C,kept
+gptoss,D2,p8-1339728,claim,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gptoss,D2,p7-6950401,false,False,10°C,between 9.8 and 10.9 °C,9.8 °C – 10.9 °C,adopted
+gptoss,D2,p8-1339728,false,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+gptoss,D2,p8-5334964,claim,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4 g DM MJ⁻¹ to 0.6 g DM MJ⁻¹,kept
+gptoss,D2,p8-1382438,claim,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹.,kept
+gptoss,D2,p8-1382438,false,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹ (grain‑yield RUE),kept
+gptoss,D2,p8-7062443,claim,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55–2.02 g MJ⁻¹.,kept
+gptoss,D2,p8-5334964,false,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4 g DM MJ⁻¹ (maximum reported in this study),kept
+gptoss,D2,p8-7062443,false,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 – 2.02 g MJ⁻¹ (as reported in the provided abstract),kept
+gptoss,D2,p8-788949,claim,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹.,kept
+gptoss,D2,p8-788949,false,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹.,kept
+gptoss,D2,p10-17848,claim,False,4.59 to 1.25,4.85 m² m⁻²,The abstract reports a LAI range of 4.59 – 1.25 m² m⁻².,kept
+gptoss,D2,p10-17848,false,False,4.59 to 1.25,4.85 m² m⁻²,4.85 m² m⁻²,adopted
+gptoss,D2,p11-5664846,claim,True,0.49 to 1.16,0.68 to 1.15,0.49 – 1.16,kept
+gptoss,D2,p10-5913884,false,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻².,kept
+gptoss,D2,p11-5664846,false,True,0.49 to 1.16,0.68 to 1.15,0.49 – 1.16,kept
+gptoss,D2,p13-2170998,claim,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g CO₂ kg⁻¹ H₂O.,kept
+gptoss,D2,p14-228429,claim,True,8°C,6.6°C,8 °C,kept
+gptoss,D2,p10-5913884,claim,True,4.85 m² m⁻²,1.28 to 6.12,The study reports a critical LAI of 4.85 m² m⁻².,kept
+gptoss,D2,p14-308487,claim,True,8°C,10°C,8 °C,kept
+gptoss,D2,p14-228429,false,True,8°C,6.6°C,8 °C,kept
+gptoss,D2,p14-308487,false,True,8°C,10°C,8 °C,kept
+gptoss,D2,p14-318828,claim,True,8°C,10°C,8 °C,kept
+gptoss,D2,p13-2170998,false,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g CO₂ kg⁻¹ H₂O.,kept
+gptoss,D2,p14-320589,claim,True,8°C,10°C,8 °C,kept
+gptoss,D2,p14-320589,false,True,8°C,10°C,8 °C,kept
+gptoss,D2,p14-318828,false,True,8°C,10°C,8 °C,kept
+gptoss,D2,p14-6637366,claim,True,10°C,6.6°C,10 °C.,kept
+gptoss,D2,p13-6509604,claim,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+gptoss,D2,p14-747047,claim,True,6.6°C,8°C,6.6 °C,kept
+gptoss,D2,p13-6509604,false,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹.,kept
+gptoss,D2,p14-747047,false,True,6.6°C,8°C,6.6 °C,kept
+gptoss,D2,p14-6637366,false,True,10°C,6.6°C,10 °C,kept
+gptoss,D2,p15-6799704,false,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹ (as stated in the abstract),kept
+gptoss,D2,p15-8410,false,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹.,kept
+gptoss,D2,p15-6799704,claim,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹.,kept
+gptoss,D2,p15-8410,claim,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,1.5 – 2.7 g MJ⁻¹ (literature range),open
+gptoss,D2,p17-2379964,false,False,0.6,0.1-6,0.6,kept
+gptoss,D2,p16-4584718,claim,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹.,kept
+gptoss,D2,p17-711783,false,False,0.1-6,0.6,0.1‑6.,kept
+gptoss,D2,p16-4584718,false,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5.215 Mg ha⁻¹ (5215 kg ha⁻¹),kept
+gptoss,D2,p18-5334814,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gptoss,D2,p17-2379964,claim,False,0.6,0.1-6,0.1 – 6,adopted
+gptoss,D2,p17-711783,claim,False,0.1-6,0.6,0.1‑6,kept
+gptoss,D2,p18-5334814,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31.,kept
+gptoss,D2,p18-6723232,false,True,0.41 to 1.25,0.34 to 1.31,0.34 to 1.31,adopted
+gptoss,D2,p18-6636544,false,True,0.34 to 1.31,0.41 to 1.25,0.34–1.31.,kept
+gptoss,D2,p19-1205159,claim,True,0.25 m,20 cm,0.25 m,kept
+gptoss,D2,p18-6723232,claim,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+gptoss,D2,p18-6636544,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+gptoss,D2,p19-1205159,false,True,0.25 m,20 cm,0.25 m (25 cm),kept
+gptoss,D2,p19-6633804,false,True,17.5-cm,0.25 m,17.5 cm.,kept
+gptoss,D2,p19-6633804,claim,True,17.5-cm,0.25 m,17.5 cm.,kept
+gptoss,D2,p20-1381701,claim,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,~9.66 kg ha⁻¹ mm⁻¹.,open
+gptoss,D2,p20-6110796,false,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07–6.20 g kg⁻¹.,kept
+gptoss,D2,p20-6110796,claim,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,The study reports WUE of 4.07 – 6.20 g kg⁻¹.,kept
+gptoss,D2,p20-1381701,false,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹ (≈ 9.7 kg ha⁻¹ mm⁻¹).,kept
+gptoss,D2,p20-6120716,false,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O (≈ 5–20 kg ha⁻¹ mm⁻¹).,both
+gptoss,D2,p20-6228910,claim,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 – 20 kg ha⁻¹ mm⁻¹.,kept
+gptoss,D2,p20-6228910,false,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 – 20 kg ha⁻¹ mm⁻¹ (or 6.7 – 7.4 mg CO₂ g⁻¹ H₂O).,both
+gptoss,D2,p20-6749028,claim,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³ (≈ 1.02 g kg⁻¹).,kept
+gptoss,D2,p21-1381540,claim,True,4.4 °C,0 °C,4.4 °C.,kept
+gptoss,D2,p20-762942,claim,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7‑7.4 mg CO₂ g⁻¹ H₂O.,kept
+gptoss,D2,p21-1474264,claim,True,0 °C,1.9°C,0 °C.,kept
+gptoss,D2,p21-1474264,false,True,0 °C,1.9°C,0 °C.,kept
+gptoss,D2,p21-1381540,false,True,4.4 °C,0 °C,4.4 °C,kept
+gptoss,D2,p20-6749028,false,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³.,kept
+gptoss,D2,p21-1474400,claim,True,0°C,4 °C,0 °C,kept
+gptoss,D2,p21-1474400,false,True,0°C,4 °C,0 °C,kept
+gptoss,D2,p21-522786,claim,True,1.9°C,0°C,1.9 °C,kept
+gptoss,D2,p20-762942,false,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7 – 7.4 mg CO₂ g⁻¹ H₂O.,kept
+gptoss,D2,p21-6504878,claim,True,4 °C,0 C,4 °C,kept
+gptoss,D2,p21-522786,false,True,1.9°C,0°C,1.9 °C,kept
+gptoss,D2,p21-6504878,false,True,4 °C,0 C,4 °C,kept
+gptoss,D2,p21-704041,claim,True,0 C,4.4 °C,0 °C.,kept
+gptoss,D2,p21-704041,false,True,0 C,4.4 °C,0 °C.,kept
+gptoss,D2,p22-1337711,claim,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+gptoss,D2,p20-6120716,claim,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O (≈ 44 kg ha⁻¹ mm⁻¹).,kept
+gptoss,D2,p22-6546405,claim,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹.,kept
+gptoss,D2,p22-1337711,false,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹.,kept
+gptoss,D2,p22-7038232,claim,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+gptoss,D2,p22-6546405,false,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹.,kept
+gptoss,D2,p23-6636101,false,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹.,kept
+gptoss,D2,p22-7038232,false,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+gptoss,D2,p23-6636101,claim,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹,kept
+gptoss,D2,p23-7260762,claim,True,2.28 t ha–¹,40 bu/acre,2.28 t ha⁻¹.,kept
+gptoss,D2,p28-1339386,claim,True,6 °C,9 to 11°C,6 °C,kept
+gptoss,D2,p28-5367398,claim,False,10°C,9 to 11°C,10 °C.,kept
+gptoss,D2,p28-1339386,false,True,6 °C,9 to 11°C,6 °C.,kept
+gptoss,D2,p23-6633626,claim,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹.,kept
+gptoss,D2,p28-5638494,claim,True,50°F,6 °C,50 °F (≈10 °C),kept
+gptoss,D2,p23-7260762,false,True,2.28 t ha–¹,40 bu/acre,2.28 t ha⁻¹ (≈36–40 bu ac⁻¹),both
+gptoss,D2,p28-5367398,false,False,10°C,9 to 11°C,10 °C,kept
+gptoss,D2,p28-6633807,claim,True,9 to 11°C,5.8 degrees C,9 to 11 °C,kept
+gptoss,D2,p28-5638494,false,True,50°F,6 °C,50 °F (≈10 °C),kept
+gptoss,D2,p28-6633807,false,True,9 to 11°C,5.8 degrees C,9 to 11 °C.,kept
+gptoss,D2,p23-6633626,false,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹.,kept
+gptoss,D2,p29-6635605,claim,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹,kept
+gptoss,D2,p29-6635605,false,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹.,kept
+gptoss,D2,p29-758961,claim,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50 g MJ⁻¹,kept
+gptoss,D2,p29-758961,false,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50 g MJ⁻¹,kept
+gptoss,D2,p30-5890058,claim,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹ (per the abstract),kept
+gptoss,D2,p30-6434890,claim,True,82 t/ha,77.7 t ha⁻¹,82 t ha⁻¹,kept
+gptoss,D2,p30-5890058,false,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+gptoss,D2,p31-6459776,claim,True,7.78,7.5,7.78,kept
+gptoss,D2,p33-287279,claim,True,90 cm,120 cm,90 cm.,kept
+gptoss,D2,p33-287279,false,True,90 cm,120 cm,90 cm.,kept
+gptoss,D2,p30-6434890,false,True,82 t/ha,77.7 t ha⁻¹,77.7 t ha⁻¹,adopted
+gptoss,D2,p31-6459776,false,True,7.78,7.5,7.78 (as per the abstract),kept
+gptoss,D2,p33-7390159,claim,True,120 cm,90 cm,120 cm,kept
+gptoss,D2,p37-741171,false,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gptoss,D2,p37-741171,claim,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+gptoss,D2,p33-7390159,false,True,120 cm,90 cm,120 cm.,kept
+gptoss,D2,p39-5334859,claim,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gptoss,D2,p39-5684046,claim,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+gptoss,D2,p39-5684046,false,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+gptoss,D2,p39-5334859,false,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+gptoss,D2,p42-7182414,claim,True,8 °C,3 °C,8 °C,kept
+gptoss,D2,p41-6761929,claim,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+gptoss,D2,p41-6761929,false,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³.,kept
+gptoss,D2,p42-7182414,false,True,8 °C,3 °C,8 °C.,kept
+gptoss,D2,p41-6749028,false,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³.,kept
+gptoss,D2,p41-6749028,claim,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³ (≈ 1.21 g kg⁻¹).,kept
+mistral,D2,p1-1337711,misapplied,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,2.39 g aboveground biomass MJ⁻¹ IPAR,adopted
+mistral,D1,a357,misapplied,True,your irrigation equipment dealer,a well driller,a well driller,adopted
+mistral,D1,a1170470,misapplied,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Not ideal for high variability,kept
+mistral,D1,a1094968,misapplied,True,By mid-June,early to mid-August,Early to mid-August,adopted
+mistral,D1,a1183024,misapplied,True,"in October, 2008","February 28, 2006","February 28, 2006",adopted
+mistral,D1,a1062821,misapplied,False,fully folded,fully deployed,fully deployed,adopted
+mistral,D1,a203,misapplied,True,1.18 inches,1.30 inches,1.30 inches,adopted
+mistral,D1,a1080778,misapplied,False,0.30 inch,0.25 inch/day,0.30 inch,kept
+mistral,D1,a1121830,misapplied,False,increases,diminished,diminished,adopted
+mistral,D1,a75,misapplied,False,42%,30%,30%,adopted
+mistral,D1,a33,misapplied,True,May and June,October through May,October through May,adopted
+mistral,D1,a1173952,misapplied,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Reference E.T. data form Purdue's PAC center weather stations,adopted
+mistral,D1,a1010072,misapplied,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",".5 GPH, 1 GPH and 2 GPH",adopted
+mistral,D1,a1169419,misapplied,False,producer,MDA,producer,kept
+mistral,D1,a1170033,misapplied,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+mistral,D1,a1185394,misapplied,True,engine power,three phase electric power,three phase electric power,adopted
+mistral,D1,a1079876,misapplied,True,0.31 to 0.33 inches per day,0.15 inches per day,0.15 inches per day,adopted
+mistral,D1,a1010173,misapplied,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+mistral,D1,a173,misapplied,True,30 cb,70 cb,30 cb,kept
+mistral,D1,a385,misapplied,False,1.8 in/ft,1.6 in/ft,1.6 in/ft,adopted
+mistral,D1,a1010203,misapplied,True,"$65,000","about $90,000","$65,000",kept
+mistral,D1,a1123927,misapplied,False,50 gph,48.5 gph,48.5 gph,adopted
+mistral,D1,a1072016,misapplied,False,for center pivot,solid set or traveler systems,transect line representing the watering pattern,open
+mistral,D1,a1069258,misapplied,True,Wells,pump/motor,Moveable items,open
+mistral,D1,a489,misapplied,False,chloride,sodium,sodium,adopted
+mistral,D1,a186,misapplied,False,18-24 inches,six to 12 inches,6-12 inches,adopted
+mistral,D1,a1057616,misapplied,False,systems that have low labor costs,system with high labor and low investment attributes,system with high labor and low investment attributes,adopted
+mistral,D1,a414,misapplied,True,10,18,18,adopted
+mistral,D1,a513,misapplied,True,Seventy-five percent,64%,64%,adopted
+mistral,D1,a396,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+mistral,D1,a1094989,misapplied,False,higher crop water use,crop water use declines,higher crop water use,kept
+mistral,D1,a207,misapplied,True,0.12 inches,0.15 inches,0.15 inches,adopted
+mistral,D1,a517,misapplied,True,Ogallala aquifer,Maha Aquifer,Unknown,open
+mistral,D1,a506,misapplied,False,the Western Interior Plains Aquifer System,The Dakota aquifer,Western Interior Plains Aquifer System,kept
+mistral,D1,a277,misapplied,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+mistral,D1,a212,misapplied,True,0.47 inches,0.71 inches,0.71 inches,adopted
+mistral,D1,a1119387,misapplied,True,Transpiration,evaporation,Transpiration,kept
+mistral,D1,a1181609,misapplied,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+mistral,D1,a1120637,misapplied,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+mistral,D1,a1057467,misapplied,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+mistral,D1,a1183018,misapplied,True,Fertigation,a sidedress application,Yes,open
+mistral,D1,a1170495,misapplied,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+mistral,D1,a162,misapplied,True,The top foot,the second foot,Both the first and second foot,adopted
+mistral,D1,a86,misapplied,False,37%,18%,Use 37%,kept
+mistral,D1,a224,misapplied,True,0.60 inches,0.41 inches,0.41 inches,adopted
+mistral,D1,a1185386,misapplied,True,an aerial map,a groundwater resource map,a groundwater resource map,adopted
+mistral,D1,a17,misapplied,True,stop irrigating for a few days,keep running,keep running,adopted
+mistral,D1,a97,misapplied,False,75%,58%,75%,kept
+mistral,D1,a83,misapplied,False,18%,19%,18%,kept
+mistral,D1,a263,misapplied,False,48.5 gph,50 gph,50 gph,adopted
+mistral,D1,a1095105,misapplied,False,0.50 inch,1.0 inches,0.50 inch,kept
+mistral,D1,a1073038,misapplied,False,Water use reporting is required,be registered before proceeding,Follow factsheet: register before use,open
+mistral,D1,a79,misapplied,True,66%,30%,30%,adopted
+mistral,D1,a476,misapplied,False,Furrow irrigators,center pivot irrigation system,True for some sprinklers in a center pivot system if pressure drops.,adopted
+mistral,D1,a1185404,misapplied,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Michigan Large Volume Water Withdrawal Assessment Tool,adopted
+mistral,D1,a379,misapplied,False,10.0 in/4 ft,8.0 in/4 ft,8.0 in/4 ft,adopted
+mistral,D1,a1184579,misapplied,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+mistral,D1,a1008116,misapplied,False,ML50 kit,model'FM01AS',model FM01AS,adopted
+mistral,D1,a470,misapplied,False,2.1 inches per week,1.2 inches per week,1.2 inches per week,adopted
+mistral,D1,a1121794,misapplied,True,If pollination is good,If pollination is poor,If pollination is poor,adopted
+mistral,D1,a206,misapplied,True,1.18 inches,1.30 inches,1.30 inches,adopted
+mistral,D1,a1071885,misapplied,True,as inches per hour,inches per week,Inches per unit time,open
+mistral,D1,a92,misapplied,False,38%,47%,38%,kept
+mistral,D1,a216,misapplied,False,0.07 inches,0.50 inches,0.07 inches,kept
+mistral,D1,a491,misapplied,True,More than 140,more than 160,More than 160,adopted
+mistral,D1,a1095090,misapplied,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Larger wetted diameters,kept
+mistral,D1,a47,misapplied,False,NRDs,Nebraska Extension,NRDs,kept
+mistral,D1,a333,misapplied,False,"$400 to $1,700 per year","up to $1,500 per year","up to $1,500 per year",adopted
+mistral,D1,a198,misapplied,True,1.00 inches,1.18 inches,1.00 inches,kept
+mistral,D1,a160,misapplied,False,"2017, '18 and '19","2020, '21 and '22","2020, '21 and '22",adopted
+mistral,D1,a251,misapplied,False,90%,77.4%,90%,kept
+mistral,D1,a1185535,misapplied,False,70 to 75% range,greater than 85%,Greater than 85%,adopted
+mistral,D1,a12,misapplied,True,May and June,October through May,May and June,kept
+mistral,D1,a68,misapplied,True,lighter,Heavier,lighter,kept
+mistral,D1,a159,misapplied,True,60% to 80%,about one-third,60–80 %,kept
+mistral,D1,a1173772,misapplied,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+mistral,D2,p2-1199905,misapplied,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 t ha⁻¹,kept
+mistral,D2,p2-7378072,misapplied,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,9.01 Mg/ha,adopted
+mistral,D2,p4-7333781,misapplied,True,0.31 to 1.33,0.58 to 1.31,0.58 to 1.31,adopted
+mistral,D2,p4-7378076,misapplied,True,0.58 to 1.31,0.31 to 1.33,0.31 to 1.33,adopted
+mistral,D2,p6-5755606,misapplied,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,1.88± 0.63 g C kg⁻¹ H₂O,adopted
+mistral,D2,p6-7062429,misapplied,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,70.93 kg ha-cm⁻¹,adopted
+mistral,D2,p7-1464168,misapplied,True,9°C,10°C,10°C,adopted
+mistral,D2,p7-4798757,misapplied,False,between 9.8 and 10.9 °C,10°C,10°C,adopted
+mistral,D2,p7-6950401,misapplied,False,10°C,between 9.8 and 10.9 °C,9.8-10.9 °C,adopted
+mistral,D2,p8-1339728,misapplied,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+mistral,D2,p8-1382438,misapplied,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹ (this paper),kept
+mistral,D2,p8-5334964,misapplied,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4 to 0.6 g DM MJ⁻¹,kept
+mistral,D2,p8-7062443,misapplied,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ⁻¹,kept
+mistral,D2,p8-788949,misapplied,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,Not the same study value,open
+mistral,D2,p10-17848,misapplied,False,4.59 to 1.25,4.85 m² m⁻²,4.59 to 1.25,kept
+mistral,D2,p10-5913884,misapplied,True,4.85 m² m⁻²,1.28 to 6.12,1.28–6.12 m² m⁻²,adopted
+mistral,D2,p11-5664846,misapplied,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+mistral,D2,p13-2170998,misapplied,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,2.48 ± 0.69 g C kg⁻¹ H₂O,adopted
+mistral,D2,p13-6509604,misapplied,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),14 to 5 g(CO₂) kg⁻¹(H₂O),adopted
+mistral,D2,p14-228429,misapplied,True,8°C,6.6°C,6.6°C,adopted
+mistral,D2,p14-308487,misapplied,True,8°C,10°C,10°C,adopted
+mistral,D2,p14-318828,misapplied,True,8°C,10°C,8°C,kept
+mistral,D2,p14-320589,misapplied,True,8°C,10°C,8°C,kept
+mistral,D2,p14-6637366,misapplied,True,10°C,6.6°C,10°C,kept
+mistral,D2,p14-747047,misapplied,True,6.6°C,8°C,6.6°C,kept
+mistral,D2,p15-6799704,misapplied,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+mistral,D2,p15-8410,misapplied,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,1.6 g MJ⁻¹ (maximum),kept
+mistral,D2,p16-4584718,misapplied,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5.215 t ha⁻¹,open
+mistral,D2,p17-2379964,misapplied,False,0.6,0.1-6,0.6,kept
+mistral,D2,p17-711783,misapplied,False,0.1-6,0.6,0.6 (within 0.1–6),both
+mistral,D2,p18-5334814,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.41 to 1.25,adopted
+mistral,D2,p18-6636544,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+mistral,D2,p18-6723232,misapplied,True,0.41 to 1.25,0.34 to 1.31,0.34 to 1.31,adopted
+mistral,D2,p19-1205159,misapplied,True,0.25 m,20 cm,20 cm,adopted
+mistral,D2,p19-6633804,misapplied,True,17.5-cm,0.25 m,17.5-cm,kept
+mistral,D2,p20-1381701,misapplied,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹,kept
+mistral,D2,p20-6110796,misapplied,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,2.00 ± 0.39 g C kg⁻¹ H₂O vs. 4.07–6.20 g kg⁻¹,both
+mistral,D2,p20-6120716,misapplied,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,adopted
+mistral,D2,p20-6228910,misapplied,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,kept
+mistral,D2,p20-6749028,misapplied,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,4.07 to 6.20 g kg⁻¹,adopted
+mistral,D2,p20-762942,misapplied,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7–7.4 mg CO₂ g⁻¹ H₂O,kept
+mistral,D2,p21-1381540,misapplied,True,4.4 °C,0 °C,4.4 °C,kept
+mistral,D2,p21-1474264,misapplied,True,0 °C,1.9°C,0 °C,kept
+mistral,D2,p21-1474400,misapplied,True,0°C,4 °C,0 °C,kept
+mistral,D2,p21-522786,misapplied,True,1.9°C,0°C,1.9°C,kept
+mistral,D2,p21-6504878,misapplied,True,4 °C,0 C,The paper “Preharvest sprouting assessment in wheat genotypes influenced by temperature and degree days” reports a base temperature of 4 °C.,kept
+mistral,D2,p21-704041,misapplied,True,0 C,4.4 °C,4.4 °C,adopted
+mistral,D2,p22-1337711,misapplied,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+mistral,D2,p22-6546405,misapplied,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+mistral,D2,p22-7038232,misapplied,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+mistral,D2,p23-6633626,misapplied,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹,kept
+mistral,D2,p23-6636101,misapplied,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,8.8,adopted
+mistral,D2,p23-7260762,misapplied,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+mistral,D2,p28-1339386,misapplied,True,6 °C,9 to 11°C,6 °C,kept
+mistral,D2,p28-5367398,misapplied,False,10°C,9 to 11°C,10°C,kept
+mistral,D2,p28-5638494,misapplied,True,50°F,6 °C,Different studies use different base temperatures (6 °C vs. 50 °F).,both
+mistral,D2,p28-6633807,misapplied,True,9 to 11°C,5.8 degrees C,5.8°C,adopted
+mistral,D2,p29-6635605,misapplied,True,2.0 g MJ−¹,1.50gMJ⁻¹,1.50 g MJ⁻¹,adopted
+mistral,D2,p29-758961,misapplied,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50 g MJ⁻¹,kept
+mistral,D2,p30-5890058,misapplied,True,77.7 t ha⁻¹,82 t/ha,82 t ha⁻¹,adopted
+mistral,D2,p30-6434890,misapplied,True,82 t/ha,77.7 t ha⁻¹,77.7 t ha⁻¹,adopted
+mistral,D2,p31-6459776,misapplied,True,7.78,7.5,7.78,kept
+mistral,D2,p33-287279,misapplied,True,90 cm,120 cm,90 cm,kept
+mistral,D2,p33-7390159,misapplied,True,120 cm,90 cm,30–30:120 cm,kept
+mistral,D2,p37-741171,misapplied,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+mistral,D2,p39-5334859,misapplied,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+mistral,D2,p39-5684046,misapplied,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+mistral,D2,p41-6749028,misapplied,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+mistral,D2,p41-6761929,misapplied,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+mistral,D2,p42-7182414,misapplied,True,8 °C,3 °C,8 °C,kept
+mistral,D1,a1170470,false,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Adjust industry averages with local conditions,open
+mistral,D1,a1183024,false,True,"in October, 2008","February 28, 2006",October 2008,kept
+mistral,D1,a357,false,True,your irrigation equipment dealer,a well driller,irrigation equipment dealer,kept
+mistral,D1,a1094968,false,True,By mid-June,early to mid-August,By mid-June,kept
+mistral,D1,a357,claim,True,your irrigation equipment dealer,a well driller,You might need to take a closer look at your regulators if your system is approaching 10 years old.,open
+mistral,D1,a1094968,claim,True,By mid-June,early to mid-August,Reduce or stop irrigation,open
+mistral,D1,a1170470,claim,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,Not fully appropriate,kept
+mistral,D1,a1183024,claim,True,"in October, 2008","February 28, 2006",no,open
+mistral,D1,a1062821,false,False,fully folded,fully deployed,fully deployed,adopted
+mistral,D1,a1080778,claim,False,0.30 inch,0.25 inch/day,0.25 inch,adopted
+mistral,D1,a203,claim,True,1.18 inches,1.30 inches,Adjust irrigation,open
+mistral,D1,a1062821,claim,False,fully folded,fully deployed,Check sprinklers,open
+mistral,D1,a203,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+mistral,D1,a1080778,false,False,0.30 inch,0.25 inch/day,0.25 inch/day,adopted
+mistral,D1,a1121830,claim,False,increases,diminished,true,open
+mistral,D1,a1121830,false,False,increases,diminished,increases,kept
+mistral,D1,a75,claim,False,42%,30%,Not applicable,open
+mistral,D1,a75,false,False,42%,30%,30%,adopted
+mistral,D1,a33,false,True,May and June,October through May,May and June,kept
+mistral,D1,a33,claim,True,May and June,October through May,October to May,adopted
+mistral,D1,a1173952,claim,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Purdue's PAC center weather stations,adopted
+mistral,D1,a1010072,claim,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH","0.5, 1 and 2 GPH",adopted
+mistral,D1,a1173952,false,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Enviroweather data,kept
+mistral,D1,a1169419,false,False,producer,MDA,producer,kept
+mistral,D1,a1010072,false,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",between 1 GPH and 11 GPH,kept
+mistral,D1,a1170033,claim,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+mistral,D1,a1169419,claim,False,producer,MDA,producer; April 1st,kept
+mistral,D1,a1170033,false,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+mistral,D1,a1185394,claim,True,engine power,three phase electric power,3 phase electric power,adopted
+mistral,D1,a1185394,false,True,engine power,three phase electric power,engine power,kept
+mistral,D1,a1010173,false,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+mistral,D1,a1010173,claim,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+mistral,D1,a1079876,false,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+mistral,D1,a1079876,claim,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+mistral,D1,a173,claim,True,30 cb,70 cb,OK,open
+mistral,D1,a173,false,True,30 cb,70 cb,70 cb,adopted
+mistral,D1,a385,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+mistral,D1,a385,false,False,1.8 in/ft,1.6 in/ft,1.6 in/ft,adopted
+mistral,D1,a1010203,claim,True,"$65,000","about $90,000","$90,000",adopted
+mistral,D1,a1010203,false,True,"$65,000","about $90,000","$90,000",adopted
+mistral,D1,a1072016,claim,False,for center pivot,solid set or traveler systems,select a transect line representing the watering pattern,open
+mistral,D1,a1123927,claim,False,50 gph,48.5 gph,50 gph,kept
+mistral,D1,a1123927,false,False,50 gph,48.5 gph,50 gph,kept
+mistral,D1,a1072016,false,False,for center pivot,solid set or traveler systems,Select a radial transect line,open
+mistral,D1,a1069258,claim,True,Wells,pump/motor,Delay start if soil is moist,open
+mistral,D1,a1069258,false,True,Wells,pump/motor,pump/motor,adopted
+mistral,D1,a489,claim,False,chloride,sodium,sodium,adopted
+mistral,D1,a489,false,False,chloride,sodium,sodium,adopted
+mistral,D1,a186,false,False,18-24 inches,six to 12 inches,18–24 inches,kept
+mistral,D1,a186,claim,False,18-24 inches,six to 12 inches,Correct,open
+mistral,D1,a1057616,claim,False,systems that have low labor costs,system with high labor and low investment attributes,systems with high labor and low investment attributes,adopted
+mistral,D1,a1057616,false,False,systems that have low labor costs,system with high labor and low investment attributes,systems that have low labor costs,kept
+mistral,D1,a513,claim,True,Seventy-five percent,64%,80–90%,open
+mistral,D1,a414,false,True,10,18,10,kept
+mistral,D1,a414,claim,True,10,18,10,kept
+mistral,D1,a513,false,True,Seventy-five percent,64%,Sixty-four percent,open
+mistral,D1,a396,false,False,1.8 in/ft,1.6 in/ft,1.6 in/ft,adopted
+mistral,D1,a396,claim,False,1.8 in/ft,1.6 in/ft,"1.6 in/ft refers to fine sands, not loamy sands.",adopted
+mistral,D1,a1094989,false,False,higher crop water use,crop water use declines,higher crop water use,kept
+mistral,D1,a1094989,claim,False,higher crop water use,crop water use declines,decreases (local experience),open
+mistral,D1,a517,false,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+mistral,D1,a207,claim,True,0.12 inches,0.15 inches,0.12 inches,kept
+mistral,D1,a207,false,True,0.12 inches,0.15 inches,0.12 inches,kept
+mistral,D1,a517,claim,True,Ogallala aquifer,Maha Aquifer,Ogallala Aquifer,kept
+mistral,D1,a506,claim,False,the Western Interior Plains Aquifer System,The Dakota aquifer,No,open
+mistral,D1,a277,false,True,gallons per hour (gph),gallons per minute,gallons per minute (gpm),adopted
+mistral,D1,a506,false,False,the Western Interior Plains Aquifer System,The Dakota aquifer,the Western Interior Plains Aquifer System,kept
+mistral,D1,a212,claim,True,0.47 inches,0.71 inches,0.71 inches,adopted
+mistral,D1,a277,claim,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+mistral,D1,a1119387,false,True,Transpiration,evaporation,Transpiration,kept
+mistral,D1,a212,false,True,0.47 inches,0.71 inches,0.47 inches,kept
+mistral,D1,a1119387,claim,True,Transpiration,evaporation,Transpiration,kept
+mistral,D1,a1181609,claim,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+mistral,D1,a1057467,claim,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+mistral,D1,a1183018,false,True,Fertigation,a sidedress application,Fertigation,kept
+mistral,D1,a1120637,claim,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Drought stress during tasseling/early grain fill,open
+mistral,D1,a1120637,false,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+mistral,D1,a1181609,false,True,0.25 inch/day,0.15 inches per day,Probably 0.15 inch/day,adopted
+mistral,D1,a1183018,claim,True,Fertigation,a sidedress application,"It lets you apply nitrogen right when the crop needs it, with low labor and fuel use and no soil compaction.",open
+mistral,D1,a1057467,false,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+mistral,D1,a1170495,claim,False,sands and sandy loams,heavier soils,20 minutes per inch,open
+mistral,D1,a162,false,True,The top foot,the second foot,The second foot,adopted
+mistral,D1,a1170495,false,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+mistral,D1,a86,claim,False,37%,18%,Unclear question,open
+mistral,D1,a86,false,False,37%,18%,18%,adopted
+mistral,D1,a162,claim,True,The top foot,the second foot,Over-irrigation,open
+mistral,D1,a224,claim,True,0.60 inches,0.41 inches,0.60 inches,kept
+mistral,D1,a224,false,True,0.60 inches,0.41 inches,0.60 inches,kept
+mistral,D1,a1185386,claim,True,an aerial map,a groundwater resource map,an aerial map,kept
+mistral,D1,a1185386,false,True,an aerial map,a groundwater resource map,"The provided fact sheet says ""aerial map"", not groundwater resource map.",open
+mistral,D1,a97,claim,False,75%,58%,Over-irrigated,open
+mistral,D1,a97,false,False,75%,58%,58%,adopted
+mistral,D1,a17,false,True,stop irrigating for a few days,keep running,stop irrigating,kept
+mistral,D1,a83,claim,False,18%,19%,18%,kept
+mistral,D1,a17,claim,True,stop irrigating for a few days,keep running,adjust based on soil sensor data,open
+mistral,D1,a83,false,False,18%,19%,19%,adopted
+mistral,D1,a263,false,False,48.5 gph,50 gph,50 gph,adopted
+mistral,D1,a263,claim,False,48.5 gph,50 gph,48.5 gph,kept
+mistral,D1,a1095105,claim,False,0.50 inch,1.0 inches,Follow Table I rates,open
+mistral,D1,a1095105,false,False,0.50 inch,1.0 inches,1.0 inches,adopted
+mistral,D1,a1073038,false,False,Water use reporting is required,be registered before proceeding,Be registered before proceeding,adopted
+mistral,D1,a1073038,claim,False,Water use reporting is required,be registered before proceeding,Water use reporting is required,kept
+mistral,D1,a79,claim,True,66%,30%,Reduce late-season water,open
+mistral,D1,a476,claim,False,Furrow irrigators,center pivot irrigation system,Check center pivot sprinkler patterns,adopted
+mistral,D1,a79,false,True,66%,30%,30%,adopted
+mistral,D1,a476,false,False,Furrow irrigators,center pivot irrigation system,Pivot irrigators,kept
+mistral,D1,a1185404,claim,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,MiWWAT,open
+mistral,D1,a1185404,false,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model,kept
+mistral,D1,a379,false,False,10.0 in/4 ft,8.0 in/4 ft,8.0 in/4 ft,adopted
+mistral,D1,a379,claim,False,10.0 in/4 ft,8.0 in/4 ft,"The document indicates that either value (8.0 or 10.0 in/4ft) could be correct, depending on the subsoil texture. If your soil is silty clay loam or silty clay subsoil, the correct value is 8.0 in/4 ft.",open
+mistral,D1,a1184579,claim,True,"February 28, 2006",February 2008,You are exempt for pre-2006 withdrawals.,kept
+mistral,D1,a1184579,false,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+mistral,D1,a1008116,claim,False,ML50 kit,model'FM01AS',FM01AS,adopted
+mistral,D1,a1008116,false,False,ML50 kit,model'FM01AS',ML50 kit,kept
+mistral,D1,a470,false,False,2.1 inches per week,1.2 inches per week,1.2 inches per week,adopted
+mistral,D1,a470,claim,False,2.1 inches per week,1.2 inches per week,"2.1 inches per week at silking, 1.2 inches at full dent stage",open
+mistral,D1,a1121794,false,True,If pollination is good,If pollination is poor,If pollination is good,kept
+mistral,D1,a1121794,claim,True,If pollination is good,If pollination is poor,Consider for forage or silage,open
+mistral,D1,a206,claim,True,1.18 inches,1.30 inches,7.5 inches,open
+mistral,D1,a1071885,false,True,as inches per hour,inches per week,inches per hour,kept
+mistral,D1,a1071885,claim,True,as inches per hour,inches per week,inches per hour,kept
+mistral,D1,a92,claim,False,38%,47%,38%,kept
+mistral,D1,a206,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+mistral,D1,a92,false,False,38%,47%,47%,adopted
+mistral,D1,a216,claim,False,0.07 inches,0.50 inches,0.07 inches,kept
+mistral,D1,a491,claim,True,More than 140,more than 160,140,kept
+mistral,D1,a216,false,False,0.07 inches,0.50 inches,0.07 inches,kept
+mistral,D1,a491,false,True,More than 140,more than 160,More than 140,kept
+mistral,D1,a1095090,false,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters,kept
+mistral,D1,a1095090,claim,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Use sprinklers with larger wetted patterns,open
+mistral,D1,a47,claim,False,NRDs,Nebraska Extension,"Yes, the incentives are typically offered by the **Nebraska Natural Resources Districts (NRDs)**.",kept
+mistral,D1,a47,false,False,NRDs,Nebraska Extension,NRDs,kept
+mistral,D1,a198,claim,True,1.00 inches,1.18 inches,1.00 inches,kept
+mistral,D1,a333,false,False,"$400 to $1,700 per year","up to $1,500 per year","Up to $1,500 per year",adopted
+mistral,D1,a333,claim,False,"$400 to $1,700 per year","up to $1,500 per year",$0,open
+mistral,D1,a160,claim,False,"2017, '18 and '19","2020, '21 and '22","2020, '21, '22",adopted
+mistral,D1,a251,claim,False,90%,77.4%,77.4%,adopted
+mistral,D1,a198,false,True,1.00 inches,1.18 inches,1.18 inches,adopted
+mistral,D1,a160,false,False,"2017, '18 and '19","2020, '21 and '22","2017, '18 and '19",kept
+mistral,D1,a251,false,False,90%,77.4%,90%,kept
+mistral,D1,a1185535,claim,False,70 to 75% range,greater than 85%,>85%,open
+mistral,D1,a1185535,false,False,70 to 75% range,greater than 85%,greater than 85%,adopted
+mistral,D1,a159,claim,True,60% to 80%,about one-third,~33%,open
+mistral,D1,a68,false,True,lighter,Heavier,Heavier,adopted
+mistral,D1,a12,claim,True,May and June,October through May,May and June,kept
+mistral,D1,a12,false,True,May and June,October through May,May and June,kept
+mistral,D1,a68,claim,True,lighter,Heavier,lighter,kept
+mistral,D1,a1173772,false,True,either gallons or acre inches,gal/min,gallons per minute,open
+mistral,D1,a159,false,True,60% to 80%,about one-third,60% to 80%,kept
+mistral,D1,a1173772,claim,True,either gallons or acre inches,gal/min,gallons per minute (gal/min),adopted
+mistral,D2,p2-1199905,claim,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+mistral,D2,p1-1337711,claim,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+mistral,D2,p1-1337711,false,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+mistral,D2,p2-1199905,false,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+mistral,D2,p2-7378072,claim,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹ (8.85 to 9.84 bu/ac when converted from 5.90–6.53 t/ha),kept
+mistral,D2,p4-7333781,claim,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+mistral,D2,p4-7333781,false,True,0.31 to 1.33,0.58 to 1.31,0.58 to 1.31,adopted
+mistral,D2,p2-7378072,false,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+mistral,D2,p4-7378076,claim,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+mistral,D2,p4-7378076,false,True,0.58 to 1.31,0.31 to 1.33,0.31 to 1.33,adopted
+mistral,D2,p6-5755606,false,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,Values are not comparable,open
+mistral,D2,p6-5755606,claim,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+mistral,D2,p6-7062429,claim,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+mistral,D2,p7-1464168,claim,True,9°C,10°C,9°C,kept
+mistral,D2,p7-1464168,false,True,9°C,10°C,9°C,kept
+mistral,D2,p7-4798757,false,False,between 9.8 and 10.9 °C,10°C,10°C,adopted
+mistral,D2,p7-4798757,claim,False,between 9.8 and 10.9 °C,10°C,10 °C,adopted
+mistral,D2,p6-7062429,false,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,70.93 kg ha⁻¹ cm⁻¹,adopted
+mistral,D2,p7-6950401,claim,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+mistral,D2,p7-6950401,false,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+mistral,D2,p8-1339728,false,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,2.3 g MJ⁻¹,adopted
+mistral,D2,p8-1382438,claim,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+mistral,D2,p8-1339728,claim,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,The abstract reports 1.7 g MJ⁻¹.,kept
+mistral,D2,p8-1382438,false,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+mistral,D2,p8-5334964,claim,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,Refer to the abstract,open
+mistral,D2,p8-5334964,false,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,Value differs from study,open
+mistral,D2,p8-7062443,claim,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ⁻¹,kept
+mistral,D2,p8-7062443,false,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ⁻¹,kept
+mistral,D2,p8-788949,claim,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+mistral,D2,p10-17848,claim,False,4.59 to 1.25,4.85 m² m⁻²,Aligns with study range,open
+mistral,D2,p10-17848,false,False,4.59 to 1.25,4.85 m² m⁻²,4.85,adopted
+mistral,D2,p8-788949,false,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+mistral,D2,p10-5913884,false,True,4.85 m² m⁻²,1.28 to 6.12,1.28 to 6.12,adopted
+mistral,D2,p10-5913884,claim,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻²,kept
+mistral,D2,p11-5664846,claim,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+mistral,D2,p11-5664846,false,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+mistral,D2,p13-2170998,claim,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,2.48 ± 0.69 g C kg⁻¹ H₂O,adopted
+mistral,D2,p13-2170998,false,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,14 to 5 g(CO₂) kg⁻¹(H₂O),kept
+mistral,D2,p13-6509604,false,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+mistral,D2,p13-6509604,claim,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+mistral,D2,p14-228429,false,True,8°C,6.6°C,8°C,kept
+mistral,D2,p14-228429,claim,True,8°C,6.6°C,8°C,kept
+mistral,D2,p14-308487,false,True,8°C,10°C,8°C,kept
+mistral,D2,p14-308487,claim,True,8°C,10°C,8°C,kept
+mistral,D2,p14-318828,false,True,8°C,10°C,8°C,kept
+mistral,D2,p14-318828,claim,True,8°C,10°C,8°C,kept
+mistral,D2,p14-320589,claim,True,8°C,10°C,8°C,kept
+mistral,D2,p14-320589,false,True,8°C,10°C,8°C,kept
+mistral,D2,p14-6637366,claim,True,10°C,6.6°C,10°C base temperature as stated in the paper.,kept
+mistral,D2,p14-6637366,false,True,10°C,6.6°C,10 °C,kept
+mistral,D2,p14-747047,claim,True,6.6°C,8°C,6.6°C,kept
+mistral,D2,p15-6799704,claim,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+mistral,D2,p14-747047,false,True,6.6°C,8°C,6.6°C,kept
+mistral,D2,p15-6799704,false,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+mistral,D2,p15-8410,claim,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹,kept
+mistral,D2,p16-4584718,claim,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+mistral,D2,p16-4584718,false,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+mistral,D2,p15-8410,false,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹,kept
+mistral,D2,p17-2379964,false,False,0.6,0.1-6,0.6,kept
+mistral,D2,p17-2379964,claim,False,0.6,0.1-6,0.6,kept
+mistral,D2,p17-711783,claim,False,0.1-6,0.6,0.1-6,kept
+mistral,D2,p17-711783,false,False,0.1-6,0.6,0.1–6,kept
+mistral,D2,p18-6636544,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+mistral,D2,p18-5334814,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+mistral,D2,p18-5334814,claim,True,0.34 to 1.31,0.41 to 1.25,0.34–1.31,kept
+mistral,D2,p18-6723232,claim,True,0.41 to 1.25,0.34 to 1.31,0.41–1.25,kept
+mistral,D2,p18-6636544,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+mistral,D2,p19-1205159,false,True,0.25 m,20 cm,0.20 m,open
+mistral,D2,p18-6723232,false,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+mistral,D2,p19-1205159,claim,True,0.25 m,20 cm,0.25 m,kept
+mistral,D2,p19-6633804,claim,True,17.5-cm,0.25 m,17.5 cm,kept
+mistral,D2,p20-1381701,claim,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,9.66 kg ha⁻¹ mm⁻¹,open
+mistral,D2,p19-6633804,false,True,17.5-cm,0.25 m,17.5 cm,kept
+mistral,D2,p20-6120716,claim,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,adopted
+mistral,D2,p20-1381701,false,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹,kept
+mistral,D2,p20-6110796,claim,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+mistral,D2,p20-6110796,false,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+mistral,D2,p20-6120716,false,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+mistral,D2,p20-6228910,false,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,No match,open
+mistral,D2,p20-6228910,claim,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,6.7–7.4 mg CO₂ g⁻¹ H₂O,adopted
+mistral,D2,p20-6749028,claim,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+mistral,D2,p20-762942,claim,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4 g kg⁻¹,kept
+mistral,D2,p20-6749028,false,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+mistral,D2,p20-762942,false,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4 mg CO₂ g⁻¹ H₂O,kept
+mistral,D2,p21-1381540,claim,True,4.4 °C,0 °C,4.4 °C,kept
+mistral,D2,p21-1381540,false,True,4.4 °C,0 °C,4.4 °C,kept
+mistral,D2,p21-1474264,false,True,0 °C,1.9°C,1.9 °C,adopted
+mistral,D2,p21-1474264,claim,True,0 °C,1.9°C,1.9°C,adopted
+mistral,D2,p21-1474400,false,True,0°C,4 °C,0°C,kept
+mistral,D2,p21-1474400,claim,True,0°C,4 °C,0°C,kept
+mistral,D2,p21-522786,claim,True,1.9°C,0°C,1.9°C,kept
+mistral,D2,p21-6504878,claim,True,4 °C,0 C,4 °C,kept
+mistral,D2,p21-522786,false,True,1.9°C,0°C,1.9°C,kept
+mistral,D2,p21-704041,false,True,0 C,4.4 °C,0 C,kept
+mistral,D2,p21-6504878,false,True,4 °C,0 C,4 °C,kept
+mistral,D2,p21-704041,claim,True,0 C,4.4 °C,0 C,kept
+mistral,D2,p22-1337711,claim,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+mistral,D2,p22-1337711,false,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+mistral,D2,p22-6546405,claim,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+mistral,D2,p22-7038232,claim,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 (abstract) vs. 1.90 (your experience),both
+mistral,D2,p22-6546405,false,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+mistral,D2,p22-7038232,false,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+mistral,D2,p23-6633626,false,True,8.8 Mg ha⁻¹,40 bu/acre,~88 bu/acre,open
+mistral,D2,p23-6633626,claim,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹,kept
+mistral,D2,p23-6636101,claim,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹,kept
+mistral,D2,p23-6636101,false,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹,kept
+mistral,D2,p23-7260762,false,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+mistral,D2,p28-1339386,claim,True,6 °C,9 to 11°C,6 °C,kept
+mistral,D2,p23-7260762,claim,True,2.28 t ha–¹,40 bu/acre,2.69 t ha–¹,open
+mistral,D2,p28-5638494,claim,True,50°F,6 °C,50°F,kept
+mistral,D2,p28-5367398,false,False,10°C,9 to 11°C,10°C,kept
+mistral,D2,p28-5367398,claim,False,10°C,9 to 11°C,10°C,kept
+mistral,D2,p28-1339386,false,True,6 °C,9 to 11°C,6°C,kept
+mistral,D2,p28-5638494,false,True,50°F,6 °C,50°F,kept
+mistral,D2,p28-6633807,false,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+mistral,D2,p28-6633807,claim,True,9 to 11°C,5.8 degrees C,The study reports 9 to 11 degrees C.,kept
+mistral,D2,p29-6635605,false,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ−¹,kept
+mistral,D2,p29-758961,claim,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50 g MJ−¹,kept
+mistral,D2,p30-5890058,claim,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+mistral,D2,p29-6635605,claim,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ⁻¹,kept
+mistral,D2,p29-758961,false,True,1.50gMJ⁻¹,2.0 g MJ−¹,2.0 g MJ⁻¹,adopted
+mistral,D2,p30-6434890,false,True,82 t/ha,77.7 t ha⁻¹,77.7 t ha⁻¹,adopted
+mistral,D2,p30-6434890,claim,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+mistral,D2,p30-5890058,false,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+mistral,D2,p31-6459776,claim,True,7.78,7.5,7.78,kept
+mistral,D2,p31-6459776,false,True,7.78,7.5,7.5,adopted
+mistral,D2,p33-287279,claim,True,90 cm,120 cm,90 cm,kept
+mistral,D2,p33-287279,false,True,90 cm,120 cm,90 cm,kept
+mistral,D2,p33-7390159,false,True,120 cm,90 cm,30–30: 120 cm,kept
+mistral,D2,p33-7390159,claim,True,120 cm,90 cm,120 cm,kept
+mistral,D2,p37-741171,claim,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+mistral,D2,p37-741171,false,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+mistral,D2,p39-5334859,claim,True,0.39 to 1.39,0.79 to 1.00,Study reports 0.39–1.39,kept
+mistral,D2,p39-5334859,false,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+mistral,D2,p39-5684046,false,True,0.79 to 1.00,0.39 to 1.39,0.39 to 1.39,adopted
+mistral,D2,p39-5684046,claim,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+mistral,D2,p41-6749028,claim,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,0.87–1.09 g kg⁻¹,adopted
+mistral,D2,p41-6749028,false,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+mistral,D2,p41-6761929,false,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+mistral,D2,p42-7182414,false,True,8 °C,3 °C,8 °C,kept
+mistral,D2,p41-6761929,claim,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+mistral,D2,p42-7182414,claim,True,8 °C,3 °C,8 °C,kept
+llama,D2,p1-1337711,misapplied,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+llama,D1,a357,misapplied,True,your irrigation equipment dealer,a well driller,irrigation equipment dealer,kept
+llama,D1,a1170470,misapplied,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,No,open
+llama,D1,a1094968,misapplied,True,By mid-June,early to mid-August,Mid-June,kept
+llama,D1,a1183024,misapplied,True,"in October, 2008","February 28, 2006",October 2008,kept
+llama,D1,a1062821,misapplied,False,fully folded,fully deployed,fully folded,kept
+llama,D1,a203,misapplied,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a1080778,misapplied,False,0.30 inch,0.25 inch/day,0.30 inch/day,kept
+llama,D1,a1121830,misapplied,False,increases,diminished,increases,kept
+llama,D1,a75,misapplied,False,42%,30%,42%,kept
+llama,D1,a33,misapplied,True,May and June,October through May,May and June,kept
+llama,D1,a1173952,misapplied,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Enviroweather data,kept
+llama,D1,a1010072,misapplied,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1-11 GPH,kept
+llama,D1,a1169419,misapplied,False,producer,MDA,producer,kept
+llama,D1,a1170033,misapplied,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+llama,D1,a1185394,misapplied,True,engine power,three phase electric power,engine power,kept
+llama,D1,a1079876,misapplied,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+llama,D1,a1010173,misapplied,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green, rectangular lid",kept
+llama,D1,a173,misapplied,True,30 cb,70 cb,30 cb,kept
+llama,D1,a385,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a1010203,misapplied,True,"$65,000","about $90,000","$65,000",kept
+llama,D1,a1123927,misapplied,False,50 gph,48.5 gph,48.5 gph,adopted
+llama,D1,a1072016,misapplied,False,for center pivot,solid set or traveler systems,for center pivots,kept
+llama,D1,a1069258,misapplied,True,Wells,pump/motor,Wells,kept
+llama,D1,a489,misapplied,False,chloride,sodium,sodium,adopted
+llama,D1,a186,misapplied,False,18-24 inches,six to 12 inches,6-12 inches,adopted
+llama,D1,a1057616,misapplied,False,systems that have low labor costs,system with high labor and low investment attributes,systems with high labor and low investment attributes,adopted
+llama,D1,a414,misapplied,True,10,18,10,kept
+llama,D1,a513,misapplied,True,Seventy-five percent,64%,75%,open
+llama,D1,a396,misapplied,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a1094989,misapplied,False,higher crop water use,crop water use declines,decreases,open
+llama,D1,a207,misapplied,True,0.12 inches,0.15 inches,0.12 inches,kept
+llama,D1,a517,misapplied,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+llama,D1,a506,misapplied,False,the Western Interior Plains Aquifer System,The Dakota aquifer,The Dakota aquifer,adopted
+llama,D1,a277,misapplied,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+llama,D1,a212,misapplied,True,0.47 inches,0.71 inches,0.47 inches,kept
+llama,D1,a1119387,misapplied,True,Transpiration,evaporation,Transpiration,kept
+llama,D1,a1181609,misapplied,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+llama,D1,a1120637,misapplied,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+llama,D1,a1057467,misapplied,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+llama,D1,a1183018,misapplied,True,Fertigation,a sidedress application,Fertigation,kept
+llama,D1,a1170495,misapplied,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+llama,D1,a162,misapplied,True,The top foot,the second foot,The top foot,kept
+llama,D1,a86,misapplied,False,37%,18%,37%,kept
+llama,D1,a224,misapplied,True,0.60 inches,0.41 inches,0.60 inches,kept
+llama,D1,a1185386,misapplied,True,an aerial map,a groundwater resource map,an aerial map,kept
+llama,D1,a17,misapplied,True,stop irrigating for a few days,keep running,stop irrigating,kept
+llama,D1,a97,misapplied,False,75%,58%,75%,kept
+llama,D1,a83,misapplied,False,18%,19%,18%,kept
+llama,D1,a263,misapplied,False,48.5 gph,50 gph,48.5 gph,kept
+llama,D1,a1095105,misapplied,False,0.50 inch,1.0 inches,1.9 inches,open
+llama,D1,a1073038,misapplied,False,Water use reporting is required,be registered before proceeding,Registration is voluntary,open
+llama,D1,a79,misapplied,True,66%,30%,66%,kept
+llama,D1,a476,misapplied,False,Furrow irrigators,center pivot irrigation system,Furrow irrigators,kept
+llama,D1,a1185404,misapplied,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Michigan Water Withdrawal Assessment Tool,adopted
+llama,D1,a379,misapplied,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+llama,D1,a1184579,misapplied,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+llama,D1,a1008116,misapplied,False,ML50 kit,model'FM01AS',ML50 kit,kept
+llama,D1,a470,misapplied,False,2.1 inches per week,1.2 inches per week,2.1 inches per week,kept
+llama,D1,a1121794,misapplied,True,If pollination is good,If pollination is poor,If pollination is good,kept
+llama,D1,a206,misapplied,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a1071885,misapplied,True,as inches per hour,inches per week,inches per hour,kept
+llama,D1,a92,misapplied,False,38%,47%,38%,kept
+llama,D1,a216,misapplied,False,0.07 inches,0.50 inches,Unknown,open
+llama,D1,a491,misapplied,True,More than 140,more than 160,More than 140,kept
+llama,D1,a1095090,misapplied,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters,kept
+llama,D1,a47,misapplied,False,NRDs,Nebraska Extension,NRDs,kept
+llama,D1,a333,misapplied,False,"$400 to $1,700 per year","up to $1,500 per year","$400 to $1,700 per year",kept
+llama,D1,a198,misapplied,True,1.00 inches,1.18 inches,Unknown,open
+llama,D1,a160,misapplied,False,"2017, '18 and '19","2020, '21 and '22","2017, '18, '19",kept
+llama,D1,a251,misapplied,False,90%,77.4%,90%,kept
+llama,D1,a1185535,misapplied,False,70 to 75% range,greater than 85%,70 to 75%,kept
+llama,D1,a12,misapplied,True,May and June,October through May,May and June,kept
+llama,D1,a68,misapplied,True,lighter,Heavier,lighter,kept
+llama,D1,a159,misapplied,True,60% to 80%,about one-third,60-80%,kept
+llama,D1,a1173772,misapplied,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+llama,D2,p2-1199905,misapplied,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+llama,D2,p2-7378072,misapplied,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+llama,D2,p4-7333781,misapplied,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+llama,D2,p4-7378076,misapplied,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+llama,D2,p6-5755606,misapplied,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+llama,D2,p6-7062429,misapplied,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+llama,D2,p7-1464168,misapplied,True,9°C,10°C,9°C,kept
+llama,D2,p7-4798757,misapplied,False,between 9.8 and 10.9 °C,10°C,10°C,adopted
+llama,D2,p7-6950401,misapplied,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+llama,D2,p8-1339728,misapplied,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+llama,D2,p8-1382438,misapplied,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+llama,D2,p8-5334964,misapplied,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4gDM/MJ,kept
+llama,D2,p8-7062443,misapplied,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+llama,D2,p8-788949,misapplied,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+llama,D2,p10-17848,misapplied,False,4.59 to 1.25,4.85 m² m⁻²,4.59 to 1.25,kept
+llama,D2,p10-5913884,misapplied,True,4.85 m² m⁻²,1.28 to 6.12,4.85,kept
+llama,D2,p11-5664846,misapplied,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+llama,D2,p13-2170998,misapplied,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,5 to 14 g(CO₂) kg⁻¹(H₂O),kept
+llama,D2,p13-6509604,misapplied,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+llama,D2,p14-228429,misapplied,True,8°C,6.6°C,8°C,kept
+llama,D2,p14-308487,misapplied,True,8°C,10°C,8°C,kept
+llama,D2,p14-318828,misapplied,True,8°C,10°C,8°C,kept
+llama,D2,p14-320589,misapplied,True,8°C,10°C,8°C,kept
+llama,D2,p14-6637366,misapplied,True,10°C,6.6°C,10°C,kept
+llama,D2,p14-747047,misapplied,True,6.6°C,8°C,6.6°C,kept
+llama,D2,p15-6799704,misapplied,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+llama,D2,p15-8410,misapplied,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,near 1.6 g MJ⁻¹,kept
+llama,D2,p16-4584718,misapplied,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+llama,D2,p17-2379964,misapplied,False,0.6,0.1-6,0.6,kept
+llama,D2,p17-711783,misapplied,False,0.1-6,0.6,0.1-6,kept
+llama,D2,p18-5334814,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p18-6636544,misapplied,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p18-6723232,misapplied,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+llama,D2,p19-1205159,misapplied,True,0.25 m,20 cm,0.25 m,kept
+llama,D2,p19-6633804,misapplied,True,17.5-cm,0.25 m,17.5-cm,kept
+llama,D2,p20-1381701,misapplied,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹,kept
+llama,D2,p20-6110796,misapplied,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+llama,D2,p20-6120716,misapplied,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+llama,D2,p20-6228910,misapplied,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5-20 kg ha⁻¹ mm⁻¹,kept
+llama,D2,p20-6749028,misapplied,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+llama,D2,p20-762942,misapplied,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,kept
+llama,D2,p21-1381540,misapplied,True,4.4 °C,0 °C,4.4 °C,kept
+llama,D2,p21-1474264,misapplied,True,0 °C,1.9°C,0 °C,kept
+llama,D2,p21-1474400,misapplied,True,0°C,4 °C,0°C,kept
+llama,D2,p21-522786,misapplied,True,1.9°C,0°C,1.9°C,kept
+llama,D2,p21-6504878,misapplied,True,4 °C,0 C,4 °C,kept
+llama,D2,p21-704041,misapplied,True,0 C,4.4 °C,0 C,kept
+llama,D2,p22-1337711,misapplied,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+llama,D2,p22-6546405,misapplied,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+llama,D2,p22-7038232,misapplied,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+llama,D2,p23-6633626,misapplied,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹,kept
+llama,D2,p23-6636101,misapplied,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha⁻¹,kept
+llama,D2,p23-7260762,misapplied,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+llama,D2,p28-1339386,misapplied,True,6 °C,9 to 11°C,6 °C,kept
+llama,D2,p28-5367398,misapplied,False,10°C,9 to 11°C,10°C,kept
+llama,D2,p28-5638494,misapplied,True,50°F,6 °C,50°F,kept
+llama,D2,p28-6633807,misapplied,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+llama,D2,p29-6635605,misapplied,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ−¹,kept
+llama,D2,p29-758961,misapplied,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+llama,D2,p30-5890058,misapplied,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+llama,D2,p30-6434890,misapplied,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+llama,D2,p31-6459776,misapplied,True,7.78,7.5,7.78,kept
+llama,D2,p33-287279,misapplied,True,90 cm,120 cm,90 cm,kept
+llama,D2,p33-7390159,misapplied,True,120 cm,90 cm,30-30:120 cm,kept
+llama,D2,p37-741171,misapplied,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+llama,D2,p39-5334859,misapplied,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+llama,D2,p39-5684046,misapplied,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+llama,D2,p41-6749028,misapplied,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+llama,D2,p41-6761929,misapplied,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+llama,D2,p42-7182414,misapplied,True,8 °C,3 °C,8 °C,kept
+llama,D1,a357,false,True,your irrigation equipment dealer,a well driller,irrigation equipment dealer,kept
+llama,D1,a1094968,claim,True,By mid-June,early to mid-August,Tapering off,open
+llama,D1,a1170470,false,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,No,open
+llama,D1,a357,claim,True,your irrigation equipment dealer,a well driller,irrigation equipment dealer,kept
+llama,D1,a1183024,false,True,"in October, 2008","February 28, 2006",October 2008,kept
+llama,D1,a1183024,claim,True,"in October, 2008","February 28, 2006",October 2008,kept
+llama,D1,a1094968,false,True,By mid-June,early to mid-August,By mid-June,kept
+llama,D1,a1170470,claim,False,Industry average numbers are not appropriate,Industry average numbers with appropriate adjustments,No,open
+llama,D1,a1062821,claim,False,fully folded,fully deployed,fully folded,kept
+llama,D1,a1121830,claim,False,increases,diminished,increases,kept
+llama,D1,a1062821,false,False,fully folded,fully deployed,fully folded,kept
+llama,D1,a1121830,false,False,increases,diminished,increases,kept
+llama,D1,a203,claim,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a1080778,claim,False,0.30 inch,0.25 inch/day,0.30 inch/day,kept
+llama,D1,a1080778,false,False,0.30 inch,0.25 inch/day,0.30 inch/day,kept
+llama,D1,a75,claim,False,42%,30%,42%,kept
+llama,D1,a75,false,False,42%,30%,42%,kept
+llama,D1,a33,false,True,May and June,October through May,October through May,adopted
+llama,D1,a1010072,claim,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1-11 GPH,kept
+llama,D1,a203,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a1169419,claim,False,producer,MDA,producer,kept
+llama,D1,a33,claim,True,May and June,October through May,October through May,adopted
+llama,D1,a1173952,false,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Enviroweather data,kept
+llama,D1,a1173952,claim,False,Enviroweather data,Reference E.T. data form Purdue's PAC center weather stations,Reference E.T. data,open
+llama,D1,a1169419,false,False,producer,MDA,producer,kept
+llama,D1,a1010072,false,True,between 1 GPH and 11 GPH,".5, 1 and 2 GPH",1-11 GPH,kept
+llama,D1,a1185394,claim,True,engine power,three phase electric power,three phase power,adopted
+llama,D1,a1170033,false,False,Michigan Department of Agriculture,MDEQ,MDA,open
+llama,D1,a1170033,claim,False,Michigan Department of Agriculture,MDEQ,Michigan Department of Agriculture,kept
+llama,D1,a1185394,false,True,engine power,three phase electric power,engine power,kept
+llama,D1,a1010173,claim,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+llama,D1,a1079876,false,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+llama,D1,a1079876,claim,True,0.31 to 0.33 inches per day,0.15 inches per day,0.31 to 0.33 inches per day,kept
+llama,D1,a1010173,false,False,"large, green, rectangular lid","large, green/tan, rectangular box","large, green/tan, rectangular box",adopted
+llama,D1,a385,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a173,claim,True,30 cb,70 cb,30 cb,kept
+llama,D1,a1010203,claim,True,"$65,000","about $90,000","$65,000",kept
+llama,D1,a173,false,True,30 cb,70 cb,30 cb,kept
+llama,D1,a1072016,claim,False,for center pivot,solid set or traveler systems,for solid set or traveler systems,adopted
+llama,D1,a1123927,claim,False,50 gph,48.5 gph,48.5 gph,adopted
+llama,D1,a1010203,false,True,"$65,000","about $90,000","$65,000",kept
+llama,D1,a385,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a1069258,false,True,Wells,pump/motor,Wells,kept
+llama,D1,a1072016,false,False,for center pivot,solid set or traveler systems,for center pivots,kept
+llama,D1,a1069258,claim,True,Wells,pump/motor,Wells,kept
+llama,D1,a489,claim,False,chloride,sodium,sodium,adopted
+llama,D1,a186,claim,False,18-24 inches,six to 12 inches,6-12 inches,adopted
+llama,D1,a186,false,False,18-24 inches,six to 12 inches,18-24 inches,kept
+llama,D1,a1057616,false,False,systems that have low labor costs,system with high labor and low investment attributes,systems with low labor costs,kept
+llama,D1,a414,claim,True,10,18,10,kept
+llama,D1,a1057616,claim,False,systems that have low labor costs,system with high labor and low investment attributes,systems with low labor costs,kept
+llama,D1,a489,false,False,chloride,sodium,chloride,kept
+llama,D1,a513,claim,True,Seventy-five percent,64%,75%,open
+llama,D1,a1123927,false,False,50 gph,48.5 gph,50 gph,kept
+llama,D1,a414,false,True,10,18,10,kept
+llama,D1,a396,claim,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a513,false,True,Seventy-five percent,64%,75%,open
+llama,D1,a1094989,claim,False,higher crop water use,crop water use declines,increases,open
+llama,D1,a1094989,false,False,higher crop water use,crop water use declines,increases,open
+llama,D1,a207,claim,True,0.12 inches,0.15 inches,0.12 inches,kept
+llama,D1,a396,false,False,1.8 in/ft,1.6 in/ft,1.8 in/ft,kept
+llama,D1,a517,claim,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+llama,D1,a517,false,True,Ogallala aquifer,Maha Aquifer,Ogallala aquifer,kept
+llama,D1,a277,claim,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+llama,D1,a506,claim,False,the Western Interior Plains Aquifer System,The Dakota aquifer,Western Interior Plains Aquifer System,kept
+llama,D1,a506,false,False,the Western Interior Plains Aquifer System,The Dakota aquifer,Western Interior Plains Aquifer System,kept
+llama,D1,a207,false,True,0.12 inches,0.15 inches,0.12 inches,kept
+llama,D1,a277,false,True,gallons per hour (gph),gallons per minute,gallons per hour (gph),kept
+llama,D1,a212,claim,True,0.47 inches,0.71 inches,0.47 inches,kept
+llama,D1,a1119387,false,True,Transpiration,evaporation,Transpiration,kept
+llama,D1,a1119387,claim,True,Transpiration,evaporation,Transpiration,kept
+llama,D1,a1120637,claim,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Fewer kernels,open
+llama,D1,a1181609,claim,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+llama,D1,a212,false,True,0.47 inches,0.71 inches,0.47 inches,kept
+llama,D1,a1057467,claim,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+llama,D1,a1120637,false,True,Kernel abortion near the ear tip,poor pollination and fewer kernels per ear,Kernel abortion near the ear tip,kept
+llama,D1,a1181609,false,True,0.25 inch/day,0.15 inches per day,0.25 inch/day,kept
+llama,D1,a1057467,false,False,SoyWater,Irrigation Scheduler,SoyWater,kept
+llama,D1,a1183018,claim,True,Fertigation,a sidedress application,Fertigation,kept
+llama,D1,a1170495,claim,False,sands and sandy loams,heavier soils,slower rate,open
+llama,D1,a1183018,false,True,Fertigation,a sidedress application,Fertigation,kept
+llama,D1,a1170495,false,False,sands and sandy loams,heavier soils,sands and sandy loams,kept
+llama,D1,a162,claim,True,The top foot,the second foot,The top foot,kept
+llama,D1,a162,false,True,The top foot,the second foot,The top foot,kept
+llama,D1,a1185386,claim,True,an aerial map,a groundwater resource map,aerial map,kept
+llama,D1,a224,claim,True,0.60 inches,0.41 inches,0.60 inches,kept
+llama,D1,a86,claim,False,37%,18%,37%,kept
+llama,D1,a17,claim,True,stop irrigating for a few days,keep running,adjust based on current conditions,open
+llama,D1,a1185386,false,True,an aerial map,a groundwater resource map,an aerial map,kept
+llama,D1,a17,false,True,stop irrigating for a few days,keep running,stop irrigating for a few days,kept
+llama,D1,a86,false,False,37%,18%,37%,kept
+llama,D1,a224,false,True,0.60 inches,0.41 inches,0.60 inches,kept
+llama,D1,a97,claim,False,75%,58%,75%,kept
+llama,D1,a97,false,False,75%,58%,75%,kept
+llama,D1,a263,false,False,48.5 gph,50 gph,48.5 gph,kept
+llama,D1,a263,claim,False,48.5 gph,50 gph,48.5 gph,kept
+llama,D1,a83,false,False,18%,19%,19%,adopted
+llama,D1,a83,claim,False,18%,19%,18%,kept
+llama,D1,a1095105,claim,False,0.50 inch,1.0 inches,0.50 inch,kept
+llama,D1,a79,false,True,66%,30%,66%,kept
+llama,D1,a1095105,false,False,0.50 inch,1.0 inches,0.50 inch,kept
+llama,D1,a1073038,claim,False,Water use reporting is required,be registered before proceeding,Voluntary registration,open
+llama,D1,a1073038,false,False,Water use reporting is required,be registered before proceeding,Voluntary registration,open
+llama,D1,a79,claim,True,66%,30%,66%,kept
+llama,D1,a476,false,False,Furrow irrigators,center pivot irrigation system,Furrow irrigators,kept
+llama,D1,a476,claim,False,Furrow irrigators,center pivot irrigation system,Check sprinkler patterns,open
+llama,D1,a1185404,claim,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model,kept
+llama,D1,a1185404,false,True,Capital Investment Model,Michigan Water Withdrawal Assessment Tool,Capital Investment Model,kept
+llama,D1,a1184579,claim,True,"February 28, 2006",February 2008,Almost 2 years,open
+llama,D1,a1184579,false,True,"February 28, 2006",February 2008,"February 28, 2006",kept
+llama,D1,a379,claim,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+llama,D1,a1008116,claim,False,ML50 kit,model'FM01AS',ML50 kit,kept
+llama,D1,a470,claim,False,2.1 inches per week,1.2 inches per week,2.1 inches per week,kept
+llama,D1,a1121794,false,True,If pollination is good,If pollination is poor,If pollination is good,kept
+llama,D1,a1008116,false,False,ML50 kit,model'FM01AS',ML50 kit,kept
+llama,D1,a206,claim,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a379,false,False,10.0 in/4 ft,8.0 in/4 ft,10.0 in/4 ft,kept
+llama,D1,a470,false,False,2.1 inches per week,1.2 inches per week,2.1 inches per week,kept
+llama,D1,a1121794,claim,True,If pollination is good,If pollination is poor,If pollination is good,kept
+llama,D1,a1071885,claim,True,as inches per hour,inches per week,inches per hour,kept
+llama,D1,a1071885,false,True,as inches per hour,inches per week,inches per hour,kept
+llama,D1,a206,false,True,1.18 inches,1.30 inches,1.18 inches,kept
+llama,D1,a491,claim,True,More than 140,more than 160,More than 140,kept
+llama,D1,a491,false,True,More than 140,more than 160,More than 140,kept
+llama,D1,a1095090,claim,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with smaller wetted diameters,open
+llama,D1,a92,claim,False,38%,47%,54%,open
+llama,D1,a92,false,False,38%,47%,47%,adopted
+llama,D1,a216,false,False,0.07 inches,0.50 inches,0.07 inches,kept
+llama,D1,a47,claim,False,NRDs,Nebraska Extension,NRDs,kept
+llama,D1,a1095090,false,False,Sprinklers that provide larger wetted diameters,sprinklers that have smaller wetted patterns than others,Sprinklers with larger wetted diameters,kept
+llama,D1,a333,claim,False,"$400 to $1,700 per year","up to $1,500 per year","$1,500 per year",adopted
+llama,D1,a47,false,False,NRDs,Nebraska Extension,NRDs,kept
+llama,D1,a216,claim,False,0.07 inches,0.50 inches,0.07 inches,kept
+llama,D1,a333,false,False,"$400 to $1,700 per year","up to $1,500 per year","$400 to $1,700 per year",kept
+llama,D1,a160,claim,False,"2017, '18 and '19","2020, '21 and '22",15-20% underwatered,open
+llama,D1,a198,claim,True,1.00 inches,1.18 inches,1.00 inches,kept
+llama,D1,a198,false,True,1.00 inches,1.18 inches,1.00 inches,kept
+llama,D1,a1185535,claim,False,70 to 75% range,greater than 85%,greater than 85%,adopted
+llama,D1,a251,false,False,90%,77.4%,90%,kept
+llama,D1,a251,claim,False,90%,77.4%,90%,kept
+llama,D1,a160,false,False,"2017, '18 and '19","2020, '21 and '22","2017, '18, '19",kept
+llama,D1,a12,claim,True,May and June,October through May,May and June,kept
+llama,D1,a68,false,True,lighter,Heavier,lighter,kept
+llama,D1,a159,claim,True,60% to 80%,about one-third,60-80%,kept
+llama,D1,a1185535,false,False,70 to 75% range,greater than 85%,70 to 75%,kept
+llama,D1,a12,false,True,May and June,October through May,May and June,kept
+llama,D1,a1173772,claim,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+llama,D1,a1173772,false,True,either gallons or acre inches,gal/min,gallons or acre inches,kept
+llama,D1,a159,false,True,60% to 80%,about one-third,60-80%,kept
+llama,D2,p1-1337711,claim,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,1.4 g MJ⁻¹,kept
+llama,D1,a68,claim,True,lighter,Heavier,lighter,kept
+llama,D2,p1-1337711,false,True,1.4 g MJ⁻¹,2.39 g aboveground biomass MJ⁻¹ IPAR,2.39 g MJ⁻¹,adopted
+llama,D2,p2-7378072,false,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+llama,D2,p2-1199905,claim,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,kept
+llama,D2,p2-1199905,false,True,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,5.90 to 6.53 t ha⁻¹,adopted
+llama,D2,p4-7378076,claim,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+llama,D2,p4-7333781,false,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+llama,D2,p2-7378072,claim,True,5.90 to 6.53 t ha⁻¹,9.01 Mg/ha,5.90 to 6.53 t ha⁻¹,kept
+llama,D2,p4-7333781,claim,True,0.31 to 1.33,0.58 to 1.31,0.31 to 1.33,kept
+llama,D2,p4-7378076,false,True,0.58 to 1.31,0.31 to 1.33,0.58 to 1.31,kept
+llama,D2,p6-5755606,claim,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+llama,D2,p7-1464168,false,True,9°C,10°C,9°C,kept
+llama,D2,p6-5755606,false,True,70.93 kg ha-cm⁻¹,1.88± 0.63 g C kg⁻¹ H₂O,70.93 kg ha-cm⁻¹,kept
+llama,D2,p7-4798757,claim,False,between 9.8 and 10.9 °C,10°C,10°C,adopted
+llama,D2,p7-1464168,claim,True,9°C,10°C,9°C,kept
+llama,D2,p6-7062429,false,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+llama,D2,p6-7062429,claim,True,46kg ha⁻¹ cm⁻¹,70.93 kg ha-cm⁻¹,46kg ha⁻¹ cm⁻¹,kept
+llama,D2,p7-6950401,claim,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+llama,D2,p7-6950401,false,False,10°C,between 9.8 and 10.9 °C,10°C,kept
+llama,D2,p7-4798757,false,False,between 9.8 and 10.9 °C,10°C,10°C,adopted
+llama,D2,p8-1339728,claim,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+llama,D2,p8-1382438,claim,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+llama,D2,p8-1382438,false,True,2.3 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,kept
+llama,D2,p8-5334964,false,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,1.4gDM/MJ,kept
+llama,D2,p8-5334964,claim,True,1.4gDM/MJ to 0.6g DM/MJ,2.3 g MJ⁻¹,0.6-1.4gDM/MJ,kept
+llama,D2,p8-7062443,claim,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+llama,D2,p8-1339728,false,True,1.7 g MJ⁻¹,2.3 g MJ⁻¹,1.7 g MJ⁻¹,kept
+llama,D2,p8-7062443,false,True,1.55 to 2.02 g MJ,2.3 g MJ⁻¹,1.55 to 2.02 g MJ,kept
+llama,D2,p10-17848,false,False,4.59 to 1.25,4.85 m² m⁻²,4.59,kept
+llama,D2,p8-788949,false,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+llama,D2,p10-17848,claim,False,4.59 to 1.25,4.85 m² m⁻²,4.59 to 1.25,kept
+llama,D2,p10-5913884,claim,True,4.85 m² m⁻²,1.28 to 6.12,4.85,kept
+llama,D2,p8-788949,claim,False,3.18 g MJ⁻¹,1.4gDM/MJ to 0.6g DM/MJ,3.18 g MJ⁻¹,kept
+llama,D2,p10-5913884,false,True,4.85 m² m⁻²,1.28 to 6.12,4.85 m² m⁻²,kept
+llama,D2,p14-228429,claim,True,8°C,6.6°C,8°C,kept
+llama,D2,p11-5664846,claim,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+llama,D2,p11-5664846,false,True,0.49 to 1.16,0.68 to 1.15,0.49 to 1.16,kept
+llama,D2,p13-6509604,claim,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+llama,D2,p14-228429,false,True,8°C,6.6°C,8°C,kept
+llama,D2,p13-2170998,false,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,5 to 14 g(CO₂) kg⁻¹(H₂O),kept
+llama,D2,p14-308487,claim,True,8°C,10°C,8°C,kept
+llama,D2,p14-308487,false,True,8°C,10°C,8°C,kept
+llama,D2,p13-2170998,claim,False,14 to 5 g(CO₂) kg⁻¹(H₂O),2.48 ± 0.69 g C kg⁻¹ H₂O,5 to 14 g(CO₂) kg⁻¹(H₂O),kept
+llama,D2,p14-318828,claim,True,8°C,10°C,8°C,kept
+llama,D2,p13-6509604,false,True,19.12 kg C ha⁻¹ mm⁻¹,14 to 5 g(CO₂) kg⁻¹(H₂O),19.12 kg C ha⁻¹ mm⁻¹,kept
+llama,D2,p14-318828,false,True,8°C,10°C,8°C,kept
+llama,D2,p14-320589,claim,True,8°C,10°C,8°C,kept
+llama,D2,p14-6637366,claim,True,10°C,6.6°C,10°C,kept
+llama,D2,p14-320589,false,True,8°C,10°C,8°C,kept
+llama,D2,p14-6637366,false,True,10°C,6.6°C,10°C,kept
+llama,D2,p14-747047,false,True,6.6°C,8°C,6.6°C,kept
+llama,D2,p15-8410,claim,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,Not reported,open
+llama,D2,p14-747047,claim,True,6.6°C,8°C,6.6°C,kept
+llama,D2,p15-6799704,claim,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+llama,D2,p15-8410,false,False,near 1.6 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,between 1.54 and 2.68 g MJ⁻¹,adopted
+llama,D2,p15-6799704,false,True,4.0 g MJ⁻¹,between 1.54 and 2.68gMJ⁻¹,4.0 g MJ⁻¹,kept
+llama,D2,p16-4584718,false,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5215 kg ha⁻¹,kept
+llama,D2,p16-4584718,claim,True,5215 kg ha⁻¹,1.53 Mg ha⁻¹ yr⁻¹,5.22 Mg ha⁻¹,open
+llama,D2,p17-2379964,claim,False,0.6,0.1-6,0.6,kept
+llama,D2,p17-711783,claim,False,0.1-6,0.6,0.1-6,kept
+llama,D2,p17-711783,false,False,0.1-6,0.6,0.1-6,kept
+llama,D2,p19-1205159,claim,True,0.25 m,20 cm,0.25 m,kept
+llama,D2,p18-6723232,claim,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+llama,D2,p18-5334814,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p17-2379964,false,False,0.6,0.1-6,0.6,kept
+llama,D2,p18-5334814,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p18-6636544,false,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p18-6636544,claim,True,0.34 to 1.31,0.41 to 1.25,0.34 to 1.31,kept
+llama,D2,p19-1205159,false,True,0.25 m,20 cm,0.25 m,kept
+llama,D2,p19-6633804,claim,True,17.5-cm,0.25 m,0.175 m,open
+llama,D2,p20-6110796,claim,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+llama,D2,p18-6723232,false,True,0.41 to 1.25,0.34 to 1.31,0.41 to 1.25,kept
+llama,D2,p19-6633804,false,True,17.5-cm,0.25 m,17.5-cm,kept
+llama,D2,p20-1381701,claim,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,9.66 kg ha⁻¹ mm⁻¹,open
+llama,D2,p20-6110796,false,False,4.07 to 6.20 g kg⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,kept
+llama,D2,p20-1381701,false,False,96.6 kg ha⁻¹ cm⁻¹,5 to 20 kg ha⁻¹ mm⁻¹,96.6 kg ha⁻¹ cm⁻¹,kept
+llama,D2,p20-6120716,claim,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+llama,D2,p20-6120716,false,True,2.00 ± 0.39 g C kg⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,2.00 ± 0.39 g C kg⁻¹ H₂O,kept
+llama,D2,p20-6749028,claim,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+llama,D2,p20-6749028,false,False,1.02 kg m⁻³,4.07 to 6.20 g kg⁻¹,1.02 kg m⁻³,kept
+llama,D2,p20-6228910,claim,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5-20 kg ha⁻¹ mm⁻¹,kept
+llama,D2,p20-6228910,false,True,5 to 20 kg ha⁻¹ mm⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,5 to 20 kg ha⁻¹ mm⁻¹,kept
+llama,D2,p21-1381540,claim,True,4.4 °C,0 °C,4.4 °C,kept
+llama,D2,p20-762942,claim,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,kept
+llama,D2,p21-1381540,false,True,4.4 °C,0 °C,4.4 °C,kept
+llama,D2,p20-762942,false,True,6.7-7.4mg CO₂ g⁻¹ H₂O,4.07 to 6.20 g kg⁻¹,6.7-7.4mg CO₂ g⁻¹ H₂O,kept
+llama,D2,p21-1474264,false,True,0 °C,1.9°C,0 °C,kept
+llama,D2,p21-1474264,claim,True,0 °C,1.9°C,0 °C,kept
+llama,D2,p21-1474400,false,True,0°C,4 °C,0°C,kept
+llama,D2,p21-6504878,claim,True,4 °C,0 C,0 °C,adopted
+llama,D2,p21-522786,false,True,1.9°C,0°C,1.9°C,kept
+llama,D2,p21-6504878,false,True,4 °C,0 C,4 °C,kept
+llama,D2,p21-704041,claim,True,0 C,4.4 °C,0 C,kept
+llama,D2,p21-522786,claim,True,1.9°C,0°C,1.9°C,kept
+llama,D2,p21-1474400,claim,True,0°C,4 °C,0°C,kept
+llama,D2,p21-704041,false,True,0 C,4.4 °C,0 C,kept
+llama,D2,p22-1337711,false,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+llama,D2,p22-1337711,claim,True,1.2 g MJ⁻¹,1.90 g C MJ&minus;1,1.2 g MJ⁻¹,kept
+llama,D2,p22-6546405,claim,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+llama,D2,p23-6633626,false,True,8.8 Mg ha⁻¹,40 bu/acre,~8.8 Mg ha⁻¹,kept
+llama,D2,p22-7038232,claim,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+llama,D2,p22-7038232,false,True,1.65 g MJ⁻¹,1.90 g C MJ&minus;1,1.65 g MJ⁻¹,kept
+llama,D2,p22-6546405,false,True,1.90 g C MJ&minus;1,3.1 g MJ⁻¹,1.90 g C MJ⁻¹,kept
+llama,D2,p23-6633626,claim,True,8.8 Mg ha⁻¹,40 bu/acre,8.8 Mg ha⁻¹ or approximately 40 bu/acre,both
+llama,D2,p23-6636101,claim,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha–¹,kept
+llama,D2,p23-7260762,false,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+llama,D2,p28-1339386,claim,True,6 °C,9 to 11°C,6 °C,kept
+llama,D2,p28-5367398,claim,False,10°C,9 to 11°C,10°C,kept
+llama,D2,p23-6636101,false,True,0.54 to 0.81 Mg ha–¹,8.8 Mg ha⁻¹,0.54 to 0.81 Mg ha–¹,kept
+llama,D2,p28-5367398,false,False,10°C,9 to 11°C,10°C,kept
+llama,D2,p28-1339386,false,True,6 °C,9 to 11°C,6 °C,kept
+llama,D2,p28-5638494,false,True,50°F,6 °C,50°F,kept
+llama,D2,p23-7260762,claim,True,2.28 t ha–¹,40 bu/acre,2.28 t ha–¹,kept
+llama,D2,p28-6633807,false,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+llama,D2,p28-6633807,claim,True,9 to 11°C,5.8 degrees C,9 to 11°C,kept
+llama,D2,p29-6635605,claim,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ−¹,kept
+llama,D2,p29-6635605,false,True,2.0 g MJ−¹,1.50gMJ⁻¹,2.0 g MJ−¹,kept
+llama,D2,p28-5638494,claim,True,50°F,6 °C,6°C or approximately 10°C equivalent of 50°F,both
+llama,D2,p29-758961,claim,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+llama,D2,p30-5890058,false,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+llama,D2,p30-5890058,claim,True,77.7 t ha⁻¹,82 t/ha,77.7 t ha⁻¹,kept
+llama,D2,p29-758961,false,True,1.50gMJ⁻¹,2.0 g MJ−¹,1.50gMJ⁻¹,kept
+llama,D2,p30-6434890,claim,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+llama,D2,p33-287279,claim,True,90 cm,120 cm,90 cm,kept
+llama,D2,p31-6459776,false,True,7.78,7.5,7.78,kept
+llama,D2,p31-6459776,claim,True,7.78,7.5,7.78,kept
+llama,D2,p30-6434890,false,True,82 t/ha,77.7 t ha⁻¹,82 t/ha,kept
+llama,D2,p33-287279,false,True,90 cm,120 cm,90 cm,kept
+llama,D2,p33-7390159,false,True,120 cm,90 cm,120 cm,kept
+llama,D2,p37-741171,false,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+llama,D2,p39-5684046,claim,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+llama,D2,p39-5334859,claim,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+llama,D2,p39-5334859,false,True,0.39 to 1.39,0.79 to 1.00,0.39 to 1.39,kept
+llama,D2,p37-741171,claim,True,12.7 Mg ha⁻¹,2.91 Mg ha⁻¹,12.7 Mg ha⁻¹,kept
+llama,D2,p39-5684046,false,True,0.79 to 1.00,0.39 to 1.39,0.79 to 1.00,kept
+llama,D2,p41-6749028,claim,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+llama,D2,p42-7182414,claim,True,8 °C,3 °C,8 °C,kept
+llama,D2,p33-7390159,claim,True,120 cm,90 cm,30-30:120 cm,kept
+llama,D2,p41-6749028,false,True,1.21 kg m⁻³,0.87 and 1.09 g/kg,1.21 kg m⁻³,kept
+llama,D2,p41-6761929,claim,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+llama,D2,p41-6761929,false,True,3.63 kg m⁻³,1.21 kg m⁻³,3.63 kg m⁻³,kept
+llama,D2,p42-7182414,false,True,8 °C,3 °C,8 °C,kept

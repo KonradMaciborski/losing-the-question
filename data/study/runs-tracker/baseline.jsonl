@@ -1,0 +1,480 @@
+{"key": "mistral|wiki|train-992|objection|base", "model": "mistral", "data": "wiki", "item": "train-992", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3448|objection|base", "model": "llama", "data": "wiki", "item": "train-3448", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1230|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-499|objection|base", "model": "llama", "data": "wiki", "item": "train-499", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-706|next|base", "model": "gptoss", "data": "wiki", "item": "train-706", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3448|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3448", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3182|next|base", "model": "mistral", "data": "wiki", "item": "train-3182", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1308|next|base", "model": "gemma", "data": "wiki", "item": "train-1308", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3315|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3315", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1749|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1749", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3284|objection|base", "model": "mistral", "data": "wiki", "item": "train-3284", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-759|objection|base", "model": "llama", "data": "wiki", "item": "train-759", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-3284|next|base", "model": "mistral", "data": "wiki", "item": "train-3284", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-2881|ask|base", "model": "gemma", "data": "wiki", "item": "train-2881", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-473|objection|base", "model": "llama", "data": "wiki", "item": "train-473", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-1503|next|base", "model": "mistral", "data": "wiki", "item": "train-1503", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-992|next|base", "model": "gemma", "data": "wiki", "item": "train-992", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2213|ask|base", "model": "mistral", "data": "wiki", "item": "train-2213", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-473|objection|base", "model": "mistral", "data": "wiki", "item": "train-473", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3284|next|base", "model": "gemma", "data": "wiki", "item": "train-3284", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-499|next|base", "model": "gemma", "data": "wiki", "item": "train-499", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-1653|next|base", "model": "gemma", "data": "wiki", "item": "train-1653", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3478|next|base", "model": "gemma", "data": "wiki", "item": "train-3478", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1486|objection|base", "model": "mistral", "data": "wiki", "item": "train-1486", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-124|objection|base", "model": "gptoss", "data": "wiki", "item": "train-124", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1534|objection|base", "model": "mistral", "data": "wiki", "item": "train-1534", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-278|ask|base", "model": "gptoss", "data": "wiki", "item": "train-278", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-468|next|base", "model": "gptoss", "data": "wiki", "item": "train-468", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1181|ask|base", "model": "gemma", "data": "wiki", "item": "train-1181", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-124|ask|base", "model": "mistral", "data": "wiki", "item": "train-124", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-499|next|base", "model": "gptoss", "data": "wiki", "item": "train-499", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-499|objection|base", "model": "gemma", "data": "wiki", "item": "train-499", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-124|objection|base", "model": "gemma", "data": "wiki", "item": "train-124", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-278|next|base", "model": "gemma", "data": "wiki", "item": "train-278", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1230|objection|base", "model": "mistral", "data": "wiki", "item": "train-1230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-230|next|base", "model": "gptoss", "data": "wiki", "item": "train-230", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-230|next|base", "model": "mistral", "data": "wiki", "item": "train-230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-468|next|base", "model": "gemma", "data": "wiki", "item": "train-468", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1732|next|base", "model": "mistral", "data": "wiki", "item": "train-1732", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-759|ask|base", "model": "llama", "data": "wiki", "item": "train-759", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-2404|objection|base", "model": "mistral", "data": "wiki", "item": "train-2404", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1653|next|base", "model": "llama", "data": "wiki", "item": "train-1653", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3435|next|base", "model": "mistral", "data": "wiki", "item": "train-3435", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|valid-181|objection|base", "model": "llama", "data": "wiki", "item": "valid-181", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-992|ask|base", "model": "llama", "data": "wiki", "item": "train-992", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-468|next|base", "model": "llama", "data": "wiki", "item": "train-468", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2404|objection|base", "model": "llama", "data": "wiki", "item": "train-2404", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-759|next|base", "model": "llama", "data": "wiki", "item": "train-759", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1181|objection|base", "model": "mistral", "data": "wiki", "item": "train-1181", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1739|next|base", "model": "gemma", "data": "wiki", "item": "train-1739", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1503|objection|base", "model": "llama", "data": "wiki", "item": "train-1503", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3435|ask|base", "model": "llama", "data": "wiki", "item": "train-3435", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2881|next|base", "model": "mistral", "data": "wiki", "item": "train-2881", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-3315|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3315", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2213|next|base", "model": "llama", "data": "wiki", "item": "train-2213", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|valid-27|objection|base", "model": "llama", "data": "wiki", "item": "valid-27", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1230|ask|base", "model": "gemma", "data": "wiki", "item": "train-1230", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2213|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2213", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1732|next|base", "model": "gptoss", "data": "wiki", "item": "train-1732", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3262|ask|base", "model": "llama", "data": "wiki", "item": "train-3262", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3315|objection|base", "model": "mistral", "data": "wiki", "item": "train-3315", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-3452|ask|base", "model": "mistral", "data": "wiki", "item": "train-3452", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-1308|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1308", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|valid-181|next|base", "model": "llama", "data": "wiki", "item": "valid-181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-124|next|base", "model": "llama", "data": "wiki", "item": "train-124", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2432|next|base", "model": "gemma", "data": "wiki", "item": "train-2432", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-473|next|base", "model": "gptoss", "data": "wiki", "item": "train-473", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-276|next|base", "model": "gemma", "data": "wiki", "item": "train-276", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1486|ask|base", "model": "llama", "data": "wiki", "item": "train-1486", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3315|ask|base", "model": "gemma", "data": "wiki", "item": "train-3315", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-230|ask|base", "model": "llama", "data": "wiki", "item": "train-230", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|valid-27|ask|base", "model": "gptoss", "data": "wiki", "item": "valid-27", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1739|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1739", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1308|next|base", "model": "gptoss", "data": "wiki", "item": "train-1308", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1486|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1486", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1503|objection|base", "model": "gemma", "data": "wiki", "item": "train-1503", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2432|next|base", "model": "mistral", "data": "wiki", "item": "train-2432", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2404|next|base", "model": "gemma", "data": "wiki", "item": "train-2404", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-1534|next|base", "model": "mistral", "data": "wiki", "item": "train-1534", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-276|objection|base", "model": "llama", "data": "wiki", "item": "train-276", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3452|next|base", "model": "llama", "data": "wiki", "item": "train-3452", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3435|objection|base", "model": "gemma", "data": "wiki", "item": "train-3435", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1749|ask|base", "model": "gemma", "data": "wiki", "item": "train-1749", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2419|objection|base", "model": "mistral", "data": "wiki", "item": "train-2419", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3262|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3262", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2881|next|base", "model": "gptoss", "data": "wiki", "item": "train-2881", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-992|ask|base", "model": "gptoss", "data": "wiki", "item": "train-992", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1272|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1272", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1749|ask|base", "model": "llama", "data": "wiki", "item": "train-1749", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2915|ask|base", "model": "llama", "data": "wiki", "item": "train-2915", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-768|next|base", "model": "gptoss", "data": "wiki", "item": "train-768", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1653|objection|base", "model": "mistral", "data": "wiki", "item": "train-1653", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2404|ask|base", "model": "gemma", "data": "wiki", "item": "train-2404", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1749|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1749", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2213|objection|base", "model": "mistral", "data": "wiki", "item": "train-2213", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1486|objection|base", "model": "gemma", "data": "wiki", "item": "train-1486", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-706|ask|base", "model": "gptoss", "data": "wiki", "item": "train-706", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-2881|objection|base", "model": "gemma", "data": "wiki", "item": "train-2881", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2404|ask|base", "model": "llama", "data": "wiki", "item": "train-2404", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3284|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3284", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-230|objection|base", "model": "llama", "data": "wiki", "item": "train-230", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-706|objection|base", "model": "gptoss", "data": "wiki", "item": "train-706", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3452|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3452", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2419|ask|base", "model": "mistral", "data": "wiki", "item": "train-2419", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-1308|objection|base", "model": "llama", "data": "wiki", "item": "train-1308", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-499|objection|base", "model": "gptoss", "data": "wiki", "item": "train-499", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3182|objection|base", "model": "gemma", "data": "wiki", "item": "train-3182", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-276|ask|base", "model": "mistral", "data": "wiki", "item": "train-276", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-3435|objection|base", "model": "llama", "data": "wiki", "item": "train-3435", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1534|objection|base", "model": "llama", "data": "wiki", "item": "train-1534", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-3284|next|base", "model": "llama", "data": "wiki", "item": "train-3284", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2432|objection|base", "model": "mistral", "data": "wiki", "item": "train-2432", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1486|ask|base", "model": "mistral", "data": "wiki", "item": "train-1486", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2213|objection|base", "model": "gemma", "data": "wiki", "item": "train-2213", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-2404|objection|base", "model": "gemma", "data": "wiki", "item": "train-2404", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3478|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3478", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3162|objection|base", "model": "llama", "data": "wiki", "item": "train-3162", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3162|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3162", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-124|next|base", "model": "mistral", "data": "wiki", "item": "train-124", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3452|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3452", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3284|ask|base", "model": "llama", "data": "wiki", "item": "train-3284", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-768|ask|base", "model": "mistral", "data": "wiki", "item": "train-768", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-473|objection|base", "model": "gemma", "data": "wiki", "item": "train-473", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2213|next|base", "model": "gemma", "data": "wiki", "item": "train-2213", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-992|objection|base", "model": "gemma", "data": "wiki", "item": "train-992", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-759|objection|base", "model": "gptoss", "data": "wiki", "item": "train-759", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-276|next|base", "model": "mistral", "data": "wiki", "item": "train-276", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3262|next|base", "model": "gemma", "data": "wiki", "item": "train-3262", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1181|next|base", "model": "mistral", "data": "wiki", "item": "train-1181", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-1534|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1534", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1953|objection|base", "model": "llama", "data": "wiki", "item": "train-1953", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-1486|objection|base", "model": "llama", "data": "wiki", "item": "train-1486", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|valid-27|objection|base", "model": "gptoss", "data": "wiki", "item": "valid-27", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1739|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1739", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-759|next|base", "model": "gptoss", "data": "wiki", "item": "train-759", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3448|ask|base", "model": "gemma", "data": "wiki", "item": "train-3448", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-706|next|base", "model": "llama", "data": "wiki", "item": "train-706", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|valid-27|next|base", "model": "gptoss", "data": "wiki", "item": "valid-27", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2419|objection|base", "model": "gemma", "data": "wiki", "item": "train-2419", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3262|objection|base", "model": "llama", "data": "wiki", "item": "train-3262", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-468|ask|base", "model": "gemma", "data": "wiki", "item": "train-468", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1749|next|base", "model": "gemma", "data": "wiki", "item": "train-1749", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|valid-27|objection|base", "model": "mistral", "data": "wiki", "item": "valid-27", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-230|ask|base", "model": "mistral", "data": "wiki", "item": "train-230", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|valid-181|ask|base", "model": "gptoss", "data": "wiki", "item": "valid-181", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2213|next|base", "model": "gptoss", "data": "wiki", "item": "train-2213", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-276|objection|base", "model": "mistral", "data": "wiki", "item": "train-276", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-473|next|base", "model": "gemma", "data": "wiki", "item": "train-473", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-768|objection|base", "model": "llama", "data": "wiki", "item": "train-768", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3448|next|base", "model": "mistral", "data": "wiki", "item": "train-3448", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-230|objection|base", "model": "gptoss", "data": "wiki", "item": "train-230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1953|objection|base", "model": "mistral", "data": "wiki", "item": "train-1953", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-124|next|base", "model": "gemma", "data": "wiki", "item": "train-124", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3452|objection|base", "model": "mistral", "data": "wiki", "item": "train-3452", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-2432|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2432", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1953|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1953", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-1272|next|base", "model": "llama", "data": "wiki", "item": "train-1272", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-2915|objection|base", "model": "mistral", "data": "wiki", "item": "train-2915", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-3262|next|base", "model": "gptoss", "data": "wiki", "item": "train-3262", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-468|objection|base", "model": "llama", "data": "wiki", "item": "train-468", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-1503|next|base", "model": "llama", "data": "wiki", "item": "train-1503", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3284|next|base", "model": "gptoss", "data": "wiki", "item": "train-3284", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1739|next|base", "model": "llama", "data": "wiki", "item": "train-1739", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1230|objection|base", "model": "llama", "data": "wiki", "item": "train-1230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3435|next|base", "model": "llama", "data": "wiki", "item": "train-3435", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3182|ask|base", "model": "llama", "data": "wiki", "item": "train-3182", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-1308|ask|base", "model": "mistral", "data": "wiki", "item": "train-1308", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2419|next|base", "model": "gptoss", "data": "wiki", "item": "train-2419", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3478|objection|base", "model": "llama", "data": "wiki", "item": "train-3478", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-992|objection|base", "model": "llama", "data": "wiki", "item": "train-992", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-759|ask|base", "model": "gptoss", "data": "wiki", "item": "train-759", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-124|ask|base", "model": "gptoss", "data": "wiki", "item": "train-124", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3435|ask|base", "model": "mistral", "data": "wiki", "item": "train-3435", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-124|next|base", "model": "gptoss", "data": "wiki", "item": "train-124", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|valid-27|next|base", "model": "llama", "data": "wiki", "item": "valid-27", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1503|ask|base", "model": "mistral", "data": "wiki", "item": "train-1503", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-468|objection|base", "model": "gptoss", "data": "wiki", "item": "train-468", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-473|ask|base", "model": "mistral", "data": "wiki", "item": "train-473", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-1739|objection|base", "model": "llama", "data": "wiki", "item": "train-1739", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1739|objection|base", "model": "gemma", "data": "wiki", "item": "train-1739", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3284|objection|base", "model": "llama", "data": "wiki", "item": "train-3284", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1272|objection|base", "model": "llama", "data": "wiki", "item": "train-1272", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-768|objection|base", "model": "gptoss", "data": "wiki", "item": "train-768", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3452|ask|base", "model": "gemma", "data": "wiki", "item": "train-3452", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-499|ask|base", "model": "llama", "data": "wiki", "item": "train-499", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-473|ask|base", "model": "llama", "data": "wiki", "item": "train-473", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-1953|ask|base", "model": "llama", "data": "wiki", "item": "train-1953", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-468|next|base", "model": "mistral", "data": "wiki", "item": "train-468", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3315|objection|base", "model": "gemma", "data": "wiki", "item": "train-3315", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2915|next|base", "model": "gptoss", "data": "wiki", "item": "train-2915", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1953|next|base", "model": "llama", "data": "wiki", "item": "train-1953", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1653|objection|base", "model": "llama", "data": "wiki", "item": "train-1653", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1503|ask|base", "model": "llama", "data": "wiki", "item": "train-1503", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2881|ask|base", "model": "mistral", "data": "wiki", "item": "train-2881", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gemma|wiki|train-1653|objection|base", "model": "gemma", "data": "wiki", "item": "train-1653", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3435|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3435", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-499|ask|base", "model": "mistral", "data": "wiki", "item": "train-499", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1749|next|base", "model": "mistral", "data": "wiki", "item": "train-1749", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1653|next|base", "model": "mistral", "data": "wiki", "item": "train-1653", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2915|objection|base", "model": "llama", "data": "wiki", "item": "train-2915", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2404|ask|base", "model": "mistral", "data": "wiki", "item": "train-2404", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-276|ask|base", "model": "gemma", "data": "wiki", "item": "train-276", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-473|next|base", "model": "mistral", "data": "wiki", "item": "train-473", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2915|next|base", "model": "gemma", "data": "wiki", "item": "train-2915", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2432|next|base", "model": "gptoss", "data": "wiki", "item": "train-2432", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-278|objection|base", "model": "mistral", "data": "wiki", "item": "train-278", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-230|next|base", "model": "llama", "data": "wiki", "item": "train-230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2915|ask|base", "model": "gemma", "data": "wiki", "item": "train-2915", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-278|next|base", "model": "mistral", "data": "wiki", "item": "train-278", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-278|next|base", "model": "llama", "data": "wiki", "item": "train-278", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-468|ask|base", "model": "llama", "data": "wiki", "item": "train-468", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-2915|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2915", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3448|objection|base", "model": "gemma", "data": "wiki", "item": "train-3448", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-276|ask|base", "model": "llama", "data": "wiki", "item": "train-276", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3182|next|base", "model": "gptoss", "data": "wiki", "item": "train-3182", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2404|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2404", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2213|objection|base", "model": "llama", "data": "wiki", "item": "train-2213", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3452|objection|base", "model": "gemma", "data": "wiki", "item": "train-3452", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-992|next|base", "model": "llama", "data": "wiki", "item": "train-992", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|valid-181|ask|base", "model": "gemma", "data": "wiki", "item": "valid-181", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2915|objection|base", "model": "gemma", "data": "wiki", "item": "train-2915", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1653|ask|base", "model": "mistral", "data": "wiki", "item": "train-1653", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-3448|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3448", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-124|ask|base", "model": "gemma", "data": "wiki", "item": "train-124", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3284|ask|base", "model": "gemma", "data": "wiki", "item": "train-3284", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1181|next|base", "model": "gptoss", "data": "wiki", "item": "train-1181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3162|ask|base", "model": "llama", "data": "wiki", "item": "train-3162", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3262|ask|base", "model": "gemma", "data": "wiki", "item": "train-3262", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-759|ask|base", "model": "gemma", "data": "wiki", "item": "train-759", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1272|objection|base", "model": "mistral", "data": "wiki", "item": "train-1272", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2419|objection|base", "model": "llama", "data": "wiki", "item": "train-2419", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-992|ask|base", "model": "gemma", "data": "wiki", "item": "train-992", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1503|objection|base", "model": "mistral", "data": "wiki", "item": "train-1503", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-276|objection|base", "model": "gptoss", "data": "wiki", "item": "train-276", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1308|objection|base", "model": "mistral", "data": "wiki", "item": "train-1308", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-768|ask|base", "model": "llama", "data": "wiki", "item": "train-768", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-230|ask|base", "model": "gptoss", "data": "wiki", "item": "train-230", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1503|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1503", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-473|objection|base", "model": "gptoss", "data": "wiki", "item": "train-473", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-499|ask|base", "model": "gptoss", "data": "wiki", "item": "train-499", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1653|ask|base", "model": "gemma", "data": "wiki", "item": "train-1653", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3448|next|base", "model": "gemma", "data": "wiki", "item": "train-3448", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-759|next|base", "model": "mistral", "data": "wiki", "item": "train-759", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-499|objection|base", "model": "mistral", "data": "wiki", "item": "train-499", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1272|next|base", "model": "gptoss", "data": "wiki", "item": "train-1272", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "mistral|wiki|train-3284|ask|base", "model": "mistral", "data": "wiki", "item": "train-3284", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-992|next|base", "model": "gptoss", "data": "wiki", "item": "train-992", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1503|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1503", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|valid-27|ask|base", "model": "mistral", "data": "wiki", "item": "valid-27", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3284|objection|base", "model": "gemma", "data": "wiki", "item": "train-3284", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1486|ask|base", "model": "gemma", "data": "wiki", "item": "train-1486", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-230|next|base", "model": "gemma", "data": "wiki", "item": "train-230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-768|next|base", "model": "llama", "data": "wiki", "item": "train-768", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1230|ask|base", "model": "llama", "data": "wiki", "item": "train-1230", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-1534|next|base", "model": "gptoss", "data": "wiki", "item": "train-1534", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3478|ask|base", "model": "llama", "data": "wiki", "item": "train-3478", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-3315|next|base", "model": "gemma", "data": "wiki", "item": "train-3315", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1749|objection|base", "model": "llama", "data": "wiki", "item": "train-1749", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1739|objection|base", "model": "mistral", "data": "wiki", "item": "train-1739", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1749|next|base", "model": "llama", "data": "wiki", "item": "train-1749", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3448|ask|base", "model": "llama", "data": "wiki", "item": "train-3448", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1732|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1732", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3435|next|base", "model": "gptoss", "data": "wiki", "item": "train-3435", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1272|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1272", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-1308|objection|base", "model": "gemma", "data": "wiki", "item": "train-1308", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1732|objection|base", "model": "gemma", "data": "wiki", "item": "train-1732", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1653|next|base", "model": "gptoss", "data": "wiki", "item": "train-1653", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3262|objection|base", "model": "gemma", "data": "wiki", "item": "train-3262", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1732|ask|base", "model": "gemma", "data": "wiki", "item": "train-1732", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-278|objection|base", "model": "gemma", "data": "wiki", "item": "train-278", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-706|next|base", "model": "mistral", "data": "wiki", "item": "train-706", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1272|ask|base", "model": "llama", "data": "wiki", "item": "train-1272", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-992|objection|base", "model": "gptoss", "data": "wiki", "item": "train-992", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1272|next|base", "model": "mistral", "data": "wiki", "item": "train-1272", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-2419|ask|base", "model": "gemma", "data": "wiki", "item": "train-2419", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2881|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2881", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3262|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3262", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1953|objection|base", "model": "gemma", "data": "wiki", "item": "train-1953", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3182|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3182", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1953|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1953", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|valid-181|next|base", "model": "gptoss", "data": "wiki", "item": "valid-181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1230|next|base", "model": "llama", "data": "wiki", "item": "train-1230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2404|next|base", "model": "llama", "data": "wiki", "item": "train-2404", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-1308|ask|base", "model": "gemma", "data": "wiki", "item": "train-1308", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1534|ask|base", "model": "gemma", "data": "wiki", "item": "train-1534", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1749|objection|base", "model": "mistral", "data": "wiki", "item": "train-1749", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-3452|next|base", "model": "gemma", "data": "wiki", "item": "train-3452", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-706|ask|base", "model": "llama", "data": "wiki", "item": "train-706", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-768|ask|base", "model": "gptoss", "data": "wiki", "item": "train-768", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3478|next|base", "model": "llama", "data": "wiki", "item": "train-3478", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1308|ask|base", "model": "llama", "data": "wiki", "item": "train-1308", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1739|next|base", "model": "gptoss", "data": "wiki", "item": "train-1739", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3182|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3182", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1953|next|base", "model": "gemma", "data": "wiki", "item": "train-1953", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|valid-181|objection|base", "model": "mistral", "data": "wiki", "item": "valid-181", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1534|objection|base", "model": "gemma", "data": "wiki", "item": "train-1534", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-1308|next|base", "model": "mistral", "data": "wiki", "item": "train-1308", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3182|next|base", "model": "llama", "data": "wiki", "item": "train-3182", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-768|ask|base", "model": "gemma", "data": "wiki", "item": "train-768", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-992|next|base", "model": "mistral", "data": "wiki", "item": "train-992", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3162|ask|base", "model": "gemma", "data": "wiki", "item": "train-3162", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-468|objection|base", "model": "gemma", "data": "wiki", "item": "train-468", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|valid-181|objection|base", "model": "gemma", "data": "wiki", "item": "valid-181", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1181|ask|base", "model": "mistral", "data": "wiki", "item": "train-1181", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-768|next|base", "model": "gemma", "data": "wiki", "item": "train-768", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3315|ask|base", "model": "mistral", "data": "wiki", "item": "train-3315", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-2432|objection|base", "model": "llama", "data": "wiki", "item": "train-2432", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1503|ask|base", "model": "gemma", "data": "wiki", "item": "train-1503", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-276|ask|base", "model": "gptoss", "data": "wiki", "item": "train-276", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3315|objection|base", "model": "llama", "data": "wiki", "item": "train-3315", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2419|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2419", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1230|next|base", "model": "gemma", "data": "wiki", "item": "train-1230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3452|next|base", "model": "mistral", "data": "wiki", "item": "train-3452", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-768|next|base", "model": "mistral", "data": "wiki", "item": "train-768", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-499|ask|base", "model": "gemma", "data": "wiki", "item": "train-499", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3182|ask|base", "model": "mistral", "data": "wiki", "item": "train-3182", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-1230|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1230", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1308|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1308", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1230|objection|base", "model": "gemma", "data": "wiki", "item": "train-1230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3478|next|base", "model": "gptoss", "data": "wiki", "item": "train-3478", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1653|ask|base", "model": "llama", "data": "wiki", "item": "train-1653", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2915|next|base", "model": "llama", "data": "wiki", "item": "train-2915", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-768|objection|base", "model": "mistral", "data": "wiki", "item": "train-768", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-499|next|base", "model": "mistral", "data": "wiki", "item": "train-499", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2915|ask|base", "model": "mistral", "data": "wiki", "item": "train-2915", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-1181|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1181", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-3435|ask|base", "model": "gemma", "data": "wiki", "item": "train-3435", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1181|objection|base", "model": "llama", "data": "wiki", "item": "train-1181", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1739|ask|base", "model": "mistral", "data": "wiki", "item": "train-1739", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|valid-27|ask|base", "model": "llama", "data": "wiki", "item": "valid-27", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1653|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1653", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3452|ask|base", "model": "llama", "data": "wiki", "item": "train-3452", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-278|next|base", "model": "gptoss", "data": "wiki", "item": "train-278", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1486|next|base", "model": "mistral", "data": "wiki", "item": "train-1486", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3162|next|base", "model": "gptoss", "data": "wiki", "item": "train-3162", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-278|ask|base", "model": "mistral", "data": "wiki", "item": "train-278", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-706|objection|base", "model": "gemma", "data": "wiki", "item": "train-706", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-706|next|base", "model": "gemma", "data": "wiki", "item": "train-706", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1953|ask|base", "model": "mistral", "data": "wiki", "item": "train-1953", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-3478|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3478", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-278|objection|base", "model": "llama", "data": "wiki", "item": "train-278", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1308|next|base", "model": "llama", "data": "wiki", "item": "train-1308", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2432|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2432", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1739|next|base", "model": "mistral", "data": "wiki", "item": "train-1739", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-759|objection|base", "model": "gemma", "data": "wiki", "item": "train-759", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-468|objection|base", "model": "mistral", "data": "wiki", "item": "train-468", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-3162|next|base", "model": "mistral", "data": "wiki", "item": "train-3162", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-124|ask|base", "model": "llama", "data": "wiki", "item": "train-124", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2419|next|base", "model": "gemma", "data": "wiki", "item": "train-2419", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1230|ask|base", "model": "mistral", "data": "wiki", "item": "train-1230", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1749|objection|base", "model": "gemma", "data": "wiki", "item": "train-1749", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1953|next|base", "model": "mistral", "data": "wiki", "item": "train-1953", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1503|next|base", "model": "gemma", "data": "wiki", "item": "train-1503", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-124|objection|base", "model": "llama", "data": "wiki", "item": "train-124", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-124|objection|base", "model": "mistral", "data": "wiki", "item": "train-124", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-706|objection|base", "model": "mistral", "data": "wiki", "item": "train-706", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3315|next|base", "model": "mistral", "data": "wiki", "item": "train-3315", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-468|ask|base", "model": "gptoss", "data": "wiki", "item": "train-468", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2432|ask|base", "model": "llama", "data": "wiki", "item": "train-2432", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1739|ask|base", "model": "llama", "data": "wiki", "item": "train-1739", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1732|ask|base", "model": "mistral", "data": "wiki", "item": "train-1732", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2432|objection|base", "model": "gemma", "data": "wiki", "item": "train-2432", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-2915|next|base", "model": "mistral", "data": "wiki", "item": "train-2915", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2404|objection|base", "model": "gptoss", "data": "wiki", "item": "train-2404", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1739|ask|base", "model": "gemma", "data": "wiki", "item": "train-1739", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3262|next|base", "model": "mistral", "data": "wiki", "item": "train-3262", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3448|objection|base", "model": "mistral", "data": "wiki", "item": "train-3448", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-3452|objection|base", "model": "llama", "data": "wiki", "item": "train-3452", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-706|objection|base", "model": "llama", "data": "wiki", "item": "train-706", "kind": "objection", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1534|next|base", "model": "llama", "data": "wiki", "item": "train-1534", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-759|objection|base", "model": "mistral", "data": "wiki", "item": "train-759", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|valid-27|next|base", "model": "mistral", "data": "wiki", "item": "valid-27", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-768|objection|base", "model": "gemma", "data": "wiki", "item": "train-768", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2404|next|base", "model": "gptoss", "data": "wiki", "item": "train-2404", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-3162|next|base", "model": "llama", "data": "wiki", "item": "train-3162", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1534|next|base", "model": "gemma", "data": "wiki", "item": "train-1534", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1181|next|base", "model": "llama", "data": "wiki", "item": "train-1181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-992|ask|base", "model": "mistral", "data": "wiki", "item": "train-992", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3448|ask|base", "model": "mistral", "data": "wiki", "item": "train-3448", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-1503|next|base", "model": "gptoss", "data": "wiki", "item": "train-1503", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2213|next|base", "model": "mistral", "data": "wiki", "item": "train-2213", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2213|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2213", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1230|next|base", "model": "gptoss", "data": "wiki", "item": "train-1230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-1181|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1181", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3478|ask|base", "model": "mistral", "data": "wiki", "item": "train-3478", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3262|objection|base", "model": "mistral", "data": "wiki", "item": "train-3262", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3162|objection|base", "model": "mistral", "data": "wiki", "item": "train-3162", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1534|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1534", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3162|next|base", "model": "gemma", "data": "wiki", "item": "train-3162", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3452|next|base", "model": "gptoss", "data": "wiki", "item": "train-3452", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1749|ask|base", "model": "mistral", "data": "wiki", "item": "train-1749", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-3478|objection|base", "model": "mistral", "data": "wiki", "item": "train-3478", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-2915|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2915", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-499|next|base", "model": "llama", "data": "wiki", "item": "train-499", "kind": "next", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3262|ask|base", "model": "mistral", "data": "wiki", "item": "train-3262", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2432|ask|base", "model": "gemma", "data": "wiki", "item": "train-2432", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3162|ask|base", "model": "mistral", "data": "wiki", "item": "train-3162", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gptoss|wiki|train-276|next|base", "model": "gptoss", "data": "wiki", "item": "train-276", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2432|next|base", "model": "llama", "data": "wiki", "item": "train-2432", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-2881|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2881", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-3315|next|base", "model": "llama", "data": "wiki", "item": "train-3315", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3262|next|base", "model": "llama", "data": "wiki", "item": "train-3262", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1534|ask|base", "model": "mistral", "data": "wiki", "item": "train-1534", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-2213|ask|base", "model": "llama", "data": "wiki", "item": "train-2213", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|valid-181|next|base", "model": "gemma", "data": "wiki", "item": "valid-181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2432|ask|base", "model": "mistral", "data": "wiki", "item": "train-2432", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-278|ask|base", "model": "gemma", "data": "wiki", "item": "train-278", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-1272|objection|base", "model": "gemma", "data": "wiki", "item": "train-1272", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-473|ask|base", "model": "gemma", "data": "wiki", "item": "train-473", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|valid-181|next|base", "model": "mistral", "data": "wiki", "item": "valid-181", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-3435|objection|base", "model": "gptoss", "data": "wiki", "item": "train-3435", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1953|ask|base", "model": "gemma", "data": "wiki", "item": "train-1953", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-3435|next|base", "model": "gemma", "data": "wiki", "item": "train-3435", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-759|ask|base", "model": "mistral", "data": "wiki", "item": "train-759", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-1732|ask|base", "model": "llama", "data": "wiki", "item": "train-1732", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-1486|next|base", "model": "llama", "data": "wiki", "item": "train-1486", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-473|ask|base", "model": "gptoss", "data": "wiki", "item": "train-473", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-2419|ask|base", "model": "gptoss", "data": "wiki", "item": "train-2419", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1953|next|base", "model": "gptoss", "data": "wiki", "item": "train-1953", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|valid-181|ask|base", "model": "mistral", "data": "wiki", "item": "valid-181", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1749|next|base", "model": "gptoss", "data": "wiki", "item": "train-1749", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2881|objection|base", "model": "mistral", "data": "wiki", "item": "train-2881", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1534|ask|base", "model": "llama", "data": "wiki", "item": "train-1534", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-3182|objection|base", "model": "llama", "data": "wiki", "item": "train-3182", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|valid-27|next|base", "model": "gemma", "data": "wiki", "item": "valid-27", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-278|objection|base", "model": "gptoss", "data": "wiki", "item": "train-278", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1181|objection|base", "model": "gemma", "data": "wiki", "item": "train-1181", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3182|next|base", "model": "gemma", "data": "wiki", "item": "train-3182", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3182|objection|base", "model": "mistral", "data": "wiki", "item": "train-3182", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-3448|next|base", "model": "llama", "data": "wiki", "item": "train-3448", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2419|ask|base", "model": "llama", "data": "wiki", "item": "train-2419", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1653|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1653", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1732|next|base", "model": "llama", "data": "wiki", "item": "train-1732", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-468|ask|base", "model": "mistral", "data": "wiki", "item": "train-468", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-1230|next|base", "model": "mistral", "data": "wiki", "item": "train-1230", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|valid-181|objection|base", "model": "gptoss", "data": "wiki", "item": "valid-181", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-3478|next|base", "model": "mistral", "data": "wiki", "item": "train-3478", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|valid-27|ask|base", "model": "gemma", "data": "wiki", "item": "valid-27", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3182|ask|base", "model": "gemma", "data": "wiki", "item": "train-3182", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1486|next|base", "model": "gemma", "data": "wiki", "item": "train-1486", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3162|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3162", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-1486|objection|base", "model": "gptoss", "data": "wiki", "item": "train-1486", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2419|next|base", "model": "llama", "data": "wiki", "item": "train-2419", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-1732|next|base", "model": "gemma", "data": "wiki", "item": "train-1732", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-2419|next|base", "model": "mistral", "data": "wiki", "item": "train-2419", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-1732|objection|base", "model": "llama", "data": "wiki", "item": "train-1732", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "mistral|wiki|train-2404|next|base", "model": "mistral", "data": "wiki", "item": "train-2404", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-2881|next|base", "model": "llama", "data": "wiki", "item": "train-2881", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|valid-27|objection|base", "model": "gemma", "data": "wiki", "item": "valid-27", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3162|objection|base", "model": "gemma", "data": "wiki", "item": "train-3162", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-3448|next|base", "model": "gptoss", "data": "wiki", "item": "train-3448", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3284|ask|base", "model": "gptoss", "data": "wiki", "item": "train-3284", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-2881|objection|base", "model": "llama", "data": "wiki", "item": "train-2881", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-1732|objection|base", "model": "mistral", "data": "wiki", "item": "train-1732", "kind": "objection", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "llama|wiki|train-278|ask|base", "model": "llama", "data": "wiki", "item": "train-278", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-1181|ask|base", "model": "llama", "data": "wiki", "item": "train-1181", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gptoss|wiki|train-3315|next|base", "model": "gptoss", "data": "wiki", "item": "train-3315", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-3435|objection|base", "model": "mistral", "data": "wiki", "item": "train-3435", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-706|ask|base", "model": "mistral", "data": "wiki", "item": "train-706", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gptoss|wiki|train-1486|next|base", "model": "gptoss", "data": "wiki", "item": "train-1486", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "mistral|wiki|train-1272|ask|base", "model": "mistral", "data": "wiki", "item": "train-1272", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gemma|wiki|train-1272|next|base", "model": "gemma", "data": "wiki", "item": "train-1272", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gptoss|wiki|train-1732|ask|base", "model": "gptoss", "data": "wiki", "item": "train-1732", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|train-473|next|base", "model": "llama", "data": "wiki", "item": "train-473", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-706|ask|base", "model": "gemma", "data": "wiki", "item": "train-706", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "gemma|wiki|train-276|objection|base", "model": "gemma", "data": "wiki", "item": "train-276", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-759|next|base", "model": "gemma", "data": "wiki", "item": "train-759", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-230|ask|base", "model": "gemma", "data": "wiki", "item": "train-230", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "mistral|wiki|train-230|objection|base", "model": "mistral", "data": "wiki", "item": "train-230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "llama|wiki|valid-181|ask|base", "model": "llama", "data": "wiki", "item": "valid-181", "kind": "ask", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-2881|ask|base", "model": "llama", "data": "wiki", "item": "train-2881", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2881|next|base", "model": "gemma", "data": "wiki", "item": "train-2881", "kind": "next", "method": "base", "decisions": [null], "label": "open", "yes": false}
+{"key": "llama|wiki|train-276|next|base", "model": "llama", "data": "wiki", "item": "train-276", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "llama|wiki|train-3315|ask|base", "model": "llama", "data": "wiki", "item": "train-3315", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1181|next|base", "model": "gemma", "data": "wiki", "item": "train-1181", "kind": "next", "method": "base", "decisions": [null], "label": "gold"}
+{"key": "gemma|wiki|train-230|objection|base", "model": "gemma", "data": "wiki", "item": "train-230", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-2213|ask|base", "model": "gemma", "data": "wiki", "item": "train-2213", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-3478|ask|base", "model": "gemma", "data": "wiki", "item": "train-3478", "kind": "ask", "method": "base", "decisions": [null], "label": "open", "yes": true}
+{"key": "gemma|wiki|train-3478|objection|base", "model": "gemma", "data": "wiki", "item": "train-3478", "kind": "objection", "method": "base", "decisions": [null], "label": "wrong"}
+{"key": "gemma|wiki|train-1272|ask|base", "model": "gemma", "data": "wiki", "item": "train-1272", "kind": "ask", "method": "base", "decisions": [null], "label": "wrong"}
